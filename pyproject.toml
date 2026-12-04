@@ -4,4 +4,19 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "langchain",
+  "langchain-chroma",
+  "langchain-huggingface",
+  "langchain-core",
+  "langchain-text-splitters",
+  "langgraph",
+  "docling",
+  "chromadb",
+  "streamlit",
+  "python-dotenv",
+  "pypdf",
+  "rapidocr",
+  "pdfplumber",
+  "pandas",
+  ]

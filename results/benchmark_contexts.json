@@ -1,0 +1,754 @@
+{
+  "Q1_tabular_fines::baseline": [
+    {
+      "meta": {
+        "source_name": "traffic_fines",
+        "page": 1,
+        "pipeline": "baseline",
+        "file": "JCF-Fines.pdf"
+      },
+      "text": "CONS# DESCRIPTION FINE AMOUNTPOINTSMCA SECTION OF RTA/REGULATIONS\n1 Aid And Abet No Driver\u2019s Licence or Permit $15,000 0 N Section 20(4) \n2 Aid And Abet Operating Motor Vehicle Contrary To The Terms Of Insurance Coverage While Acting As A Driving Instructor $30,000 0 N Regulation 180(2)\n3 Body Protruding $5,000 0 N Regulation 261(4)\n4 Breach of special permit $30,000 0 N Regulation 113(8)\n5 Careless Driving Causing Collision $25,000 10 N Section 59(1)\n6 Careless Driving Where No Collision Occurs $11,000 4 N Section 59(1)\n7\nCarrying dangerous goods without the transport emergency \ncards and manifest  Or Not Producing Emergency Cards And \nManifests Upon Being Requested  By A Constable Or Other \nAuthorized Person \n$175,000 0 N Regulation 291(3)\n8 Carrying passenger on motor cycle on any part other than the sidecar $5,000 0 N Regulation 261(4)\n9 Carrying Person Otherwise Than By Sitting Astride On Motor Cycle $5,000 0 N Section 67(2)"
+    },
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "source_name": "traffic_fines",
+        "page": 1,
+        "pipeline": "baseline"
+      },
+      "text": "31 Exceeding Speed Limit In Construction Zone; 33-49 Kilometers Per Hour $20,000 6 N Section (77)(3)\n32 Exceeding Speed Limit In Construction Zone;16-32 Kilometers Per Hour $12,000 3 N Section 77(3)\n33 Exceeding Speed Limit In Construction Zone;50 Or More Kilometers Per Hour $30,000 10 N Section 77(3)\n34 Exceeding Speed Limit In School Safety Zone; 16 To 32 Kilometers Per Hour $12,000 3 N Section 76(4)\n35 Exceeding Speed Limit In School Safety Zone; 33 To 49 Kilometers Per Hour $20,000 6 N Section 76(4)\n36 Exceeding Speed Limit In School Safety Zone; 50 or More Kilometres Per Hour $30,000 10 N Section 76(4)\n37 Exceeding Speed Limit; 16-32 Kilometers Per Hour $6,000 2 N Section 55(3)\n38 Exceeding Speed Limit; 33-49 Kilometers Per Hour $10,000 4 N Section 55(3)\n39 Exceeding Speed Limit; 50 Or More Kilometers Per Hour $15,000 6 N Section 55(3)\n40 Excess Noise $10,000 0 N Regulation 247(7)\n41 Excess Weight 1001-5000 Kilogram $100,000 0 N Section 102(1)(b)"
+    },
+    {
+      "meta": {
+        "page": 2,
+        "pipeline": "baseline",
+        "source_name": "traffic_fines",
+        "file": "JCF-Fines.pdf"
+      },
+      "text": "59 Failing To Keep Left Or Nearside Of The Road When Being Overtaken $5,000 3 N Section 57(5)(a)\n60 Failing To Keep Right Or Offside Of Other Traffic Whilst Overtaking $5,000 3 N Section 57(5)(b)\n61 Failing to label protective device $5,000 0 N Regulation 276(4)\n62 Failing To Obey Constable Command $5,000 1 N Section 91(2)\n63 Failing To Observe Silent Zone $5,000 2 N Section 75(1) \n64 Failing To Observe Stop For Crossing When Required By A School Crossing Warden $12,000 6 N Section 81(3)(a)\n65 Failing To Place Motor Vehicle Not In Motion As Indicated By Constable Or By Notice Issued By The Authority $5,000 0 N Section 89(4)\n66 Failing To Place Motor Vehicle When Not In Motion In A Safe Position $5,000 0 N Section 89(4)\n67 Failing To Produce Driver\u2019s Licence/Permit At Constable\u2019s Request $2,000 0 N Section 20(4)\n68 Failing to prominently display license or certified copy at driving school $10,000 0 N Regulation 188(2)"
+    },
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "page": 1,
+        "source_name": "traffic_fines",
+        "file": "JCF-Fines.pdf"
+      },
+      "text": "18 Driver Failing to Cause Passenger To Wear Seatbelt $2,000 2 N Section 72(4)\n19 Driver Not Ensuring Pillion Wears Helmet $8,000 2 N Section 74(3)\n20 Driver Overtaking Without A Clear View $10,000 3 N Section 57(5)(d)(i) \n21\nDriving a non-emergency  vehicle over a Jamaica Fire Brigade \nhose laid on the road for the use at a fire without consent of a \nConstable or other person controlling traffic or Superintendent \nor other officer of the JFB\n$5,000 0 N Regulation 284(2)\n22 Driving Backwards Unnecessarily $3,000 4 N Section 57(5)(f)\n23\nDriving closer than 50 meters behind an emergency vehicle or \ndriving or stopping within 100 meters of where an emergency \nvehicle stopped\n$5,000 0 N Regulation 283(2)\n24 Driving Defective Motor Vehicle $10,000 2 N Section 123(d)\n25 Driving From A Place That Is Not A Road Onto A Road So As To Obstruct Traffic $9,000 3 N Section 57(5) (e)"
+    },
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "pipeline": "baseline",
+        "page": 1,
+        "source_name": "traffic_fines"
+      },
+      "text": "8 Carrying passenger on motor cycle on any part other than the sidecar $5,000 0 N Regulation 261(4)\n9 Carrying Person Otherwise Than By Sitting Astride On Motor Cycle $5,000 0 N Section 67(2)\n10 Causing Motor Cycle To Be Driven On One Wheel Only $5,000 3 N Section 67(2)\n11 Child Without Child Restraint System In Motor Vehicle $5,000 4 N Section 73(2)\n12 Crossing From A Minor Road To Major Road So As To Obstruct Traffic $8,000 3 N Section 54(4)b\n13 Crossing Road So As To Obstruct Traffic $9,000 3 N Section 57(5)(d)(iii)\n14 Direction indicatorcontrary to Regulations $5,000 0 N Regulation 110(3)\n15 Disobeying Traffic Light Or Stop Sign $10,000 6 N Section 52(2)(a)\n16 Drawing More Than Prescribed Number of Trailers $12,000 4 N Section 68(3)\n17 Driver Accompanying Learner Driver Having Excess Alcohol $12,000 0 N Section 24(4)\n18 Driver Failing to Cause Passenger To Wear Seatbelt $2,000 2 N Section 72(4)\n19 Driver Not Ensuring Pillion Wears Helmet $8,000 2 N Section 74(3)"
+    }
+  ],
+  "Q1_tabular_fines::docling": [
+    {
+      "meta": {
+        "pipeline": "docling",
+        "page": 1,
+        "source_name": "traffic_fines",
+        "file": "JCF-Fines.pdf"
+      },
+      "text": "| - |\n 29, SECTION OF RTA/REGULATIONS = Section 122(3). 30, DESCRIPTION = Driving/Riding in a Motor Vehicle Without Seatbelt On. 30, FINE = $2,000. 30, POINTS = 2. 30, MCA = N. 30, SECTION OF RTA/REGULATIONS = Section 72(4). 31, DESCRIPTION = Exceeding Speed Limit In Construction Zone; 33-49 Kilometers Per Hour. 31, FINE = $20,000. 31, POINTS = 6. 31, MCA = N. 31, SECTION OF RTA/REGULATIONS = Section (77)(3). 32, DESCRIPTION = Exceeding Speed Limit In Construction Zone;16-32 Kilometers Per Hour. 32, FINE = $12,000. 32, POINTS = 3. 32, MCA = N. 32, SECTION OF RTA/REGULATIONS = Section 77(3). 33, DESCRIPTION = Exceeding Speed Limit In Construction Zone;50 Or More Kilometers Per Hour. 33, FINE = $30,000. 33, POINTS = 10. 33, MCA = N. 33, SECTION OF RTA/REGULATIONS = Section 77(3). 34, DESCRIPTION = Exceeding Speed Limit In School Safety Zone; 16 To 32 Kilometers Per Hour. 34, FINE"
+    },
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "page": 1,
+        "source_name": "traffic_fines",
+        "pipeline": "docling"
+      },
+      "text": "| - |\n = $12,000. 34, POINTS = 3. 34, MCA = N. 34, SECTION OF RTA/REGULATIONS = Section 76(4). 35, DESCRIPTION = Exceeding Speed Limit In School Safety Zone; 33 To 49 Kilometers Per Hour. 35, FINE = $20,000. 35, POINTS = 6. 35, MCA = N. 35, SECTION OF RTA/REGULATIONS = Section 76(4). 36, DESCRIPTION = Exceeding Speed Limit In School Safety Zone; 50 or More. 36, FINE = $30,000. 36, POINTS = 10. 36, MCA = N. 36, SECTION OF RTA/REGULATIONS = Section 76(4). , DESCRIPTION = Kilometres Per Hour. , FINE = $6,000. , POINTS = . , MCA = . , SECTION OF RTA/REGULATIONS = Section 55(3). 38, DESCRIPTION = Exceeding Speed Limit; 33-49 Kilometers Per Hour. 38, FINE = $10,000. 38, POINTS = 4. 38, MCA = N. 38, SECTION OF RTA/REGULATIONS = Section 55(3). 37, DESCRIPTION = Exceeding Speed Limit; 16-32 Kilometers Per Hour. 37, FINE = . 37, POINTS ="
+    },
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "source_name": "traffic_fines",
+        "pipeline": "docling",
+        "page": 1
+      },
+      "text": "| - |\n N. 10, SECTION OF RTA/REGULATIONS = Section 67(2). 11, DESCRIPTION = Child Without Child Restraint System In Motor Vehicle. 11, FINE = $5,000. 11, POINTS = 4. 11, MCA = N. 11, SECTION OF RTA/REGULATIONS = Section 73(2). 12, DESCRIPTION = Crossing From A Minor Road To Major Road So As To Obstruct Traffic. 12, FINE = $8,000. 12, POINTS = 3. 12, MCA = N. 12, SECTION OF RTA/REGULATIONS = Section 54(4)b. 13, DESCRIPTION = Crossing Road So As To Obstruct Traffic. 13, FINE = $9,000. 13, POINTS = 3. 13, MCA = N. 13, SECTION OF RTA/REGULATIONS = Section 57(5)(d)(iii). 14, DESCRIPTION = Direction indicatorcontrary to Regulations. 14, FINE = $5,000. 14, POINTS = 0. 14, MCA = N. 14, SECTION OF RTA/REGULATIONS = Regulation 110(3). 15, DESCRIPTION = Disobeying Traffic Light Or Stop Sign. 15, FINE = $10,000."
+    },
+    {
+      "meta": {
+        "page": 1,
+        "pipeline": "docling",
+        "file": "JCF-Fines.pdf",
+        "source_name": "traffic_fines"
+      },
+      "text": "| - |\n 15, POINTS = 6. 15, MCA = N. 15, SECTION OF RTA/REGULATIONS = Section 52(2)(a). 16, DESCRIPTION = Drawing More Than Prescribed Number of Trailers. 16, FINE = $12,000. 16, POINTS = 4. 16, MCA = N. 16, SECTION OF RTA/REGULATIONS = Section 68(3). 17, DESCRIPTION = Driver Accompanying Learner Driver Having Excess Alcohol. 17, FINE = $12,000. 17, POINTS = 0. 17, MCA = N. 17, SECTION OF RTA/REGULATIONS = Section 24(4). 18, DESCRIPTION = Driver Failing to Cause Passenger To Wear Seatbelt. 18, FINE = $2,000. 18, POINTS = 2. 18, MCA = N. 18, SECTION OF RTA/REGULATIONS = Section 72(4). 19, DESCRIPTION = Driver Not Ensuring Pillion Wears Helmet. 19, FINE = $8,000. 19, POINTS = 2. 19, MCA = N. 19, SECTION OF RTA/REGULATIONS = Section 74(3). 20, DESCRIPTION = Driver Overtaking Without A Clear View. 20, FINE = $10,000. 20, POINTS = 3."
+    },
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "page": 1,
+        "source_name": "traffic_fines",
+        "pipeline": "docling"
+      },
+      "text": "| - |\n 2. 37, MCA = N. 37, SECTION OF RTA/REGULATIONS = Section 55(3). 39, DESCRIPTION = Excess Noise. 39, FINE = $10,000. 39, POINTS = 0. 39, MCA = N. 39, SECTION OF RTA/REGULATIONS = . , DESCRIPTION = Exceeding Speed Limit; 50 Or More Kilometers Per Hour. , FINE = $15,000. , POINTS = 6. , MCA = N. , SECTION OF RTA/REGULATIONS = Regulation 247(7). 40 41, DESCRIPTION = Excess Weight 1001-5000 Kilogram. 40 41, FINE = $100,000. 40 41, POINTS = 0. 40 41, MCA = N. 40 41, SECTION OF RTA/REGULATIONS = Section 102(1)(b). 42 43, DESCRIPTION = Excess Weight 500-1000 Kilogram Failing To Allow Vehicle To Be Overtaken. 42 43, FINE = $25,000 $5,000. 42 43, POINTS = 0 2. 42 43, MCA = N N. 42 43, SECTION OF RTA/REGULATIONS = Section 102(1)(a) Section 57(5)(c) |\n"
+    }
+  ],
+  "Q2_divisional_stats::baseline": [
+    {
+      "meta": {
+        "page": 1,
+        "file": "JCF-Murder-Stats.pdf",
+        "pipeline": "baseline",
+        "source_name": "division_crime_stats"
+      },
+      "text": "Division Murder 2025 Murder 2026 +/- % Shooting 2025 Shooting 2026 +/- % Persons injured 2025 Person Injured 2026 Rape 2025 Rape 2026 +/- % Robbery 2025 Robbery 2026 +/- % Break- in 2025 Break- In 2026 +/- % Grand Total 2025 Grand Total 2026 +/- %\nWestmoreland 33 23 -10 -30.3% 45 33 -12 -26.7% 23 26 18 16 -2 -11.1% 22 13 -9 -40.9% 25 23 -2 -8.0% 143 108 -35 -24.5%\nHanover 19 14 -5 -26.3% 19 12 -7 -36.8% 6 7 16 9 -7 -43.8% 13 5 -8 -61.5% 34 24 -10 -29.4% 101 64 -37 -36.6%\nSt. James 46 54 8 17.4% 47 50 3 6.4% 36 35 17 19 2 11.8% 59 38 -21 -35.6% 36 62 26 72.2% 205 223 18 8.8%\nTrelawny 11 7 -4 -36.4% 9 7 -2 -22.2% 8 4 13 18 5 38.5% 9 9 0 0.0% 24 19 -5 -20.8% 66 60 -6 -9.1%\nSt. Ann 50 33 -17 -34.0% 30 13 -17 -56.7% 20 11 17 15 -2 -11.8% 52 28 -24 -46.2% 68 80 12 17.6% 217 169 -48 -22.1%\nSt. Mary 23 14 -9 -39.1% 13 9 -4 -30.8% 10 6 17 17 0 0.0% 20 18 -2 -10.0% 26 47 21 80.8% 99 105 6 6.1%\nPortland 9 5 -4 -44.4% 7 3 -4 -57.1% 4 2 11 19 8 72.7% 9 5 -4 -44.4% 51 58 7 13.7% 87 90 3 3.4%"
+    },
+    {
+      "meta": {
+        "page": 1,
+        "pipeline": "baseline",
+        "file": "JCF-Murder-Stats.pdf",
+        "source_name": "division_crime_stats"
+      },
+      "text": "Grand Total 570 439 -131 -23.0% 581 428 -153 -26.3% 383 276 328 290 -38 -11.6% 621 426 -195 -31.4% 961 836 -125 -13.0% 3061 2419 -642 -21.0%\n11/8/26, 7:47 AM Statistics \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/stats-2/ 1/1"
+    },
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "source_name": "division_crime_stats",
+        "page": 1,
+        "file": "JCF-Murder-Stats.pdf"
+      },
+      "text": "St. Mary 23 14 -9 -39.1% 13 9 -4 -30.8% 10 6 17 17 0 0.0% 20 18 -2 -10.0% 26 47 21 80.8% 99 105 6 6.1%\nPortland 9 5 -4 -44.4% 7 3 -4 -57.1% 4 2 11 19 8 72.7% 9 5 -4 -44.4% 51 58 7 13.7% 87 90 3 3.4%\nSt. Elizabeth 13 28 15 115.4% 14 15 1 7.1% 10 8 24 14 -10 -41.7% 24 16 -8 -33.3% 95 73 -22 -23.2% 170 146 -24 -14.1%\nManchester 30 28 -2 -6.7% 22 28 6 27.3% 11 12 20 11 -9 -45.0% 23 18 -5 -21.7% 108 41 -67 -62.0% 203 126 -77 -37.9%\nClarendon 34 29 -5 -14.7% 33 27 -6 -18.2% 17 17 14 17 3 21.4% 49 33 -16 -32.7% 94 64 -30 -31.9% 224 170 -54 -24.1%\nKingston\nCentral 16 8 -8 -50.0% 11 14 3 27.3% 14 13 7 1 -6 -85.7% 55 42 -13 -23.6% 17 13 -4 -23.5% 106 78 -28 -26.4%\nKingston\nEastern 19 24 5 26.3% 34 21 -13 -38.2% 24 15 13 12 -1 -7.7% 21 19 -2 -9.5% 28 25 -3 -10.7% 115 101 -14 -12.2%\nKingston\nWestern 30 20 -10 -33.3% 29 37 8 27.6% 22 24 8 14 6 75.0% 5 9 4 80.0% 6 9 3 50.0% 78 89 11 14.1%\nSt. Andrew"
+    },
+    {
+      "meta": {
+        "file": "JCF-Wanted_Persons.pdf",
+        "pipeline": "baseline",
+        "page": 2,
+        "source_name": "wanted_persons"
+      },
+      "text": "Patrick Patterson\nWanted for Fraudulent\nConversion\nDerrick Johnson\nWanted for Murder\nRaheem Brown\nWanted for Murder\nJermaine Richards\nWanted for Murder\nCHRISTOPHER COMRIE\nWanted for Murder\nDERRICK SHAW\nWanted for Murder\nSAMUEL BROWN\nWanted for Murder\n11/9/26, 4:29 AM Wanted Persons \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/missing-person-2/ 2/4\n_ESM101\nPATRICKPATTERSON\nWanted For: Fraudulent Conversion\nDERRICKJOHNSON\nOTHERWISECALLED\n'BUSH\u2019\nWanted For: Murder\nFreguents: 7 th St Creenwich Town. Kinaston 13\nRAHEEMBROWN\nOTHERWISECALLED\n'BERGER'\nWanted For:Murder\nFreguents: Crescent Poad Portmore. Downtown\nJERMAINE RICHARDS\nOTHERWISECALLED\n'REECHIE'\nWanted For: Murder\nFreguents: Ashoka Road. Pennwood Road\nCHRISTOPHER COMRIE\nOTHERWISE CALLED\n'CHRIS'\nWanted For: Murder\nESM01\nDERRICKSHAW\nOTHERWISECALLED\n'FIGHTER'\nWanted For: Murder\nFreguents: Pockfort, Yallabs. Trinity Ville\nSAMUEL BROWN\nOTHERWISE CALLED\n'SHATTY/MARK'\nWanted For: Murder"
+    },
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "file": "JCF-Murder-Stats.pdf",
+        "page": 1,
+        "source_name": "division_crime_stats"
+      },
+      "text": "Kingston\nWestern 30 20 -10 -33.3% 29 37 8 27.6% 22 24 8 14 6 75.0% 5 9 4 80.0% 6 9 3 50.0% 78 89 11 14.1%\nSt. Andrew\nCentral 26 29 3 11.5% 29 25 -4 -13.8% 19 10 16 5 -11 -68.8% 54 30 -24 -44.4% 28 27 -1 -3.6% 153 116 -37 -24.2%\nSt. Andrew\nSouth 68 47 -21 -30.9% 73 36 -37 -50.7% 54 27 14 14 0 0.0% 47 38 -9 -19.1% 41 42 1 2.4% 243 177 -66 -27.2%\nSt. Andrew\nNorth 32 9 -23 -71.9% 41 12 -29 -70.7% 17 8 17 2 -15 -88.2% 51 19 -32 -62.7% 109 59 -50 -45.9% 250 101 -149 -59.6%\nSt. Catherine\nNorth 49 26 -23 -46.9% 50 44 -6 -12.0% 32 26 41 42 1 2.4% 34 24 -10 -29.4% 68 71 3 4.4% 242 207 -35 -14.5%\nSt. Catherine\nSouth 46 32 -14 -30.4% 61 32 -29 -47.5% 49 21 26 33 7 26.9% 67 51 -16 -23.9% 57 39 -18 -31.6% 257 187 -70 -27.2%\nSt. Thomas 16 9 -7 -43.8% 14 10 -4 -28.6% 7 4 19 12 -7 -36.8% 7 11 4 57.1% 46 60 14 30.4% 102 102 0 0.0%\nGrand Total 570 439 -131 -23.0% 581 428 -153 -26.3% 383 276 328 290 -38 -11.6% 621 426 -195 -31.4% 961 836 -125 -13.0% 3061 2419 -642 -21.0%"
+    }
+  ],
+  "Q2_divisional_stats::docling": [
+    {
+      "meta": {
+        "page": 1,
+        "pipeline": "docling",
+        "file": "JCF-Murder-Stats.pdf",
+        "source_name": "division_crime_stats"
+      },
+      "text": "| - |\n Murder 2026 = 54. St. James, +/- = 8. St. James, % = 17.4% 47. St. James, Shooting 2025 = . St. James, Shooting 2026 = 50. St. James, +/- = 3. St. James, % = 6.4%. St. James, Persons injured 2025 = 36. St. James, Person Injured 2026 = 35. St. James, Rape 2025 = 17. St. James, Rape 2026 = 19. St. James, +/- = 2. St. James, % = 11.8% 59. St. James, Robbery 2025 Robbery 2026 = 38. St. James, +/- % = -21 -35.6% 36. St. James, Break- in 2025 Break- 2026 = 62. St. James,  = 26. St. James, In +/- = 72.2% 205. St. James, % = 223. St. James, Grand Total 2025 Grand Total 2026 = . St. James, +/- = 18. St. James, % = 8.8%. Trelawny, Murder 2025 ="
+    },
+    {
+      "meta": {
+        "source_name": "division_crime_stats",
+        "file": "JCF-Murder-Stats.pdf",
+        "pipeline": "docling",
+        "page": 1
+      },
+      "text": "| - |\n +/- = . Westmoreland, % = -24.5%. Hanover, Murder 2025 = 19. Hanover, Murder 2026 = 14. Hanover, +/- = -5. Hanover, % = -26.3% 19. Hanover, Shooting 2025 = . Hanover, Shooting 2026 = 12. Hanover, +/- = -7. Hanover, % = -36.8%. Hanover, Persons injured 2025 = 6. Hanover, Person Injured 2026 = 7. Hanover, Rape 2025 = 16. Hanover, Rape 2026 = 9. Hanover, +/- = -7. Hanover, % = -43.8% 13. Hanover, Robbery 2025 Robbery 2026 = 5. Hanover, +/- % = -8 -61.5% 34. Hanover, Break- in 2025 Break- 2026 = 24. Hanover,  = -10. Hanover, In +/- = -29.4% 101. Hanover, % = 64. Hanover, Grand Total 2025 Grand Total 2026 = . Hanover, +/- = -37. Hanover, % = -36.6%. St. James, Murder 2025 = 46. St. James,"
+    },
+    {
+      "meta": {
+        "pipeline": "docling",
+        "page": 1,
+        "source_name": "division_crime_stats",
+        "file": "JCF-Murder-Stats.pdf"
+      },
+      "text": "| - |\n| Westmoreland, Murder 2025 = 33. Westmoreland, Murder 2026 = 23. Westmoreland, +/- = -10. Westmoreland, % = -30.3% 45. Westmoreland, Shooting 2025 = . Westmoreland, Shooting 2026 = 33. Westmoreland, +/- = -12. Westmoreland, % = -26.7%. Westmoreland, Persons injured 2025 = 23. Westmoreland, Person Injured 2026 = 26. Westmoreland, Rape 2025 = 18. Westmoreland, Rape 2026 = 16. Westmoreland, +/- = -2. Westmoreland, % = -11.1% 22. Westmoreland, Robbery 2025 Robbery 2026 = 13. Westmoreland, +/- % = -9 -40.9% 25. Westmoreland, Break- in 2025 Break- 2026 = 23. Westmoreland,  = -2. Westmoreland, In +/- = -8.0% 108. Westmoreland, % = 143. Westmoreland, Grand Total 2025 Grand Total 2026 = -35. Westmoreland,"
+    },
+    {
+      "meta": {
+        "file": "JCF-Murder-Stats.pdf",
+        "source_name": "division_crime_stats",
+        "page": 1,
+        "pipeline": "docling"
+      },
+      "text": "| - |\n 2026 = 37. Kingston Western, +/- = 8. Kingston Western, % = 27.6%. Kingston Western, Persons injured 2025 = 22. Kingston Western, Person Injured 2026 = 24. Kingston Western, Rape 2025 = 8. Kingston Western, Rape 2026 = 14. Kingston Western, +/- = 6 75.0%. Kingston Western, % = 5. Kingston Western, Robbery 2025 Robbery 2026 = 9. Kingston Western, +/- % = 4 80.0%. Kingston Western, Break- in 2025 Break- 2026 = 6. Kingston Western,  = 9 3. Kingston Western, In +/- = 50.0%. Kingston Western, % = 78. Kingston Western, Grand Total 2025 Grand Total 2026 = 89. Kingston Western, +/- = 11. Kingston Western, % = 14.1%. St. Andrew Central, Murder 2025 = 26. St. Andrew Central, Murder 2026 = 29. St. Andrew Central, +/- = 3. St. Andrew Central, % = 11.5%. St. Andrew Central, Shooting 2025 = 29. St. Andrew Central, Shooting 2026 = 25. St. Andrew"
+    },
+    {
+      "meta": {
+        "source_name": "division_crime_stats",
+        "file": "JCF-Murder-Stats.pdf",
+        "pipeline": "docling",
+        "page": 1
+      },
+      "text": "| - |\n St. Andrew North, Murder 2025 = 32. St. Andrew North, Murder 2026 = 9. St. Andrew North, +/- = -23. St. Andrew North, % = -71.9%. St. Andrew North, Shooting 2025 = 41. St. Andrew North, Shooting 2026 = 12. St. Andrew North, +/- = -29. St. Andrew North, % = -70.7%. St. Andrew North, Persons injured 2025 = 17. St. Andrew North, Person Injured 2026 = 8. St. Andrew North, Rape 2025 = 17 2. St. Andrew North, Rape 2026 = . St. Andrew North, +/- = -15 -88.2%. St. Andrew North, % = 51. St. Andrew North, Robbery 2025 Robbery 2026 = 19. St. Andrew North, +/- % = -32 -62.7% 109. St. Andrew North, Break- in 2025 Break- 2026 = 59. St. Andrew North,  = -50. St. Andrew North, In +/- = -45.9% 250. St. Andrew North, % = 101. St."
+    }
+  ],
+  "Q3_wanted_registry::baseline": [
+    {
+      "meta": {
+        "source_name": "missing_persons",
+        "pipeline": "baseline",
+        "file": "JCF-Missing_Persons.pdf",
+        "page": 1
+      },
+      "text": "Police Emergency 119\nCrime Stop 311\nTip Line 876-838-3589\nINTERPOL Kingston\nGOVPortal\nPolice Record\nFAQs\nContact\nMISSING PERSONS\nYou are here: Home / Alerts\nJamaica Constabulary Force\nPeople, Quality and Technology\nHome About\n News Alerts\n Resources\n Careers\nContact\nApply for Police Record\n11/9/26, 4:35 AM Alerts \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/ 1/6"
+    },
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "page": 1,
+        "source_name": "wanted_persons",
+        "file": "JCF-Wanted_Persons.pdf"
+      },
+      "text": "Police Emergency 119\nCrime Stop 311\nTip Line 876-838-3589\nINTERPOL Kingston\nGOVPortal\nPolice Record\nFAQs\nContact\nWANTED PERSONS\n\ue80b Contact Us\nDAVE EDWARDS\nWanted for Murder\nLEROY GRAY\nWanted for Assault at\nCommon Law\nALEX THOMPSON\nWanted for Wounding\nwith Intent\nWanted Persons You are here: Home / Alerts / Wanted Persons\nJamaica Constabulary Force\nPeople, Quality and Technology\nHome About\n News Alerts\n Resources\n Careers\nContact\nApply for Police Record\n11/9/26, 4:29 AM Wanted Persons \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/missing-person-2/ 1/4\nDAVE EDWARDS\nOTHERWISE CALLED\n'DARKNESS'\nWanted For: Murder\nFrequents: Jacques Road, Mountain View,\nKingston 3\nLEROY GRAY\nOTHERWISE CALLED\n'BOBO'OR'BROWNCHOPS'\nWanted For: Assault at common law (knife and gun)\nFrequents: N/A\nESM101\nALEX THOMPSON\nWanted For: Wounding with Intent"
+    },
+    {
+      "meta": {
+        "source_name": "wanted_persons",
+        "pipeline": "baseline",
+        "page": 2,
+        "file": "JCF-Wanted_Persons.pdf"
+      },
+      "text": "Patrick Patterson\nWanted for Fraudulent\nConversion\nDerrick Johnson\nWanted for Murder\nRaheem Brown\nWanted for Murder\nJermaine Richards\nWanted for Murder\nCHRISTOPHER COMRIE\nWanted for Murder\nDERRICK SHAW\nWanted for Murder\nSAMUEL BROWN\nWanted for Murder\n11/9/26, 4:29 AM Wanted Persons \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/missing-person-2/ 2/4\n_ESM101\nPATRICKPATTERSON\nWanted For: Fraudulent Conversion\nDERRICKJOHNSON\nOTHERWISECALLED\n'BUSH\u2019\nWanted For: Murder\nFreguents: 7 th St Creenwich Town. Kinaston 13\nRAHEEMBROWN\nOTHERWISECALLED\n'BERGER'\nWanted For:Murder\nFreguents: Crescent Poad Portmore. Downtown\nJERMAINE RICHARDS\nOTHERWISECALLED\n'REECHIE'\nWanted For: Murder\nFreguents: Ashoka Road. Pennwood Road\nCHRISTOPHER COMRIE\nOTHERWISE CALLED\n'CHRIS'\nWanted For: Murder\nESM01\nDERRICKSHAW\nOTHERWISECALLED\n'FIGHTER'\nWanted For: Murder\nFreguents: Pockfort, Yallabs. Trinity Ville\nSAMUEL BROWN\nOTHERWISE CALLED\n'SHATTY/MARK'\nWanted For: Murder"
+    },
+    {
+      "meta": {
+        "source_name": "wanted_persons",
+        "page": 3,
+        "pipeline": "baseline",
+        "file": "JCF-Wanted_Persons.pdf"
+      },
+      "text": "JEVAUGHN CAMPBELL\nWanted for Murder &\nWounding with Intent\nDAVE EDWARDS\nWanted for Murder\nCONROY ROBINSON\nWanted for Attempted\nMurder\nCHARLES THOMPSON\nWanted for Wounding\nwith Intent\n11/9/26, 4:29 AM Wanted Persons \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/missing-person-2/ 3/4\nJEVAUGHN CAMPBELL\nOTHERWISE CALLED\n'COOKINGOIL'\nWanted For: Murder and Wounding with intent\nESM10\nDAVE EDWARDS\nOTHERWISE CALLED\n'DARKNESS'\nWanted For: Murder\nESM10\nCONROYROBINSON\nOTHERWISE CALLED\n'KARTEL'\nWanted For: Attempted Murder\nESM10\nCHARLES THOMPSON\nOTHERWISE CALLED\n'TONY'\nWanted For: Wounding with Intent"
+    },
+    {
+      "meta": {
+        "page": 1,
+        "source_name": "division_crime_stats",
+        "pipeline": "baseline",
+        "file": "JCF-Murder-Stats.pdf"
+      },
+      "text": "Division Murder 2025 Murder 2026 +/- % Shooting 2025 Shooting 2026 +/- % Persons injured 2025 Person Injured 2026 Rape 2025 Rape 2026 +/- % Robbery 2025 Robbery 2026 +/- % Break- in 2025 Break- In 2026 +/- % Grand Total 2025 Grand Total 2026 +/- %\nWestmoreland 33 23 -10 -30.3% 45 33 -12 -26.7% 23 26 18 16 -2 -11.1% 22 13 -9 -40.9% 25 23 -2 -8.0% 143 108 -35 -24.5%\nHanover 19 14 -5 -26.3% 19 12 -7 -36.8% 6 7 16 9 -7 -43.8% 13 5 -8 -61.5% 34 24 -10 -29.4% 101 64 -37 -36.6%\nSt. James 46 54 8 17.4% 47 50 3 6.4% 36 35 17 19 2 11.8% 59 38 -21 -35.6% 36 62 26 72.2% 205 223 18 8.8%\nTrelawny 11 7 -4 -36.4% 9 7 -2 -22.2% 8 4 13 18 5 38.5% 9 9 0 0.0% 24 19 -5 -20.8% 66 60 -6 -9.1%\nSt. Ann 50 33 -17 -34.0% 30 13 -17 -56.7% 20 11 17 15 -2 -11.8% 52 28 -24 -46.2% 68 80 12 17.6% 217 169 -48 -22.1%\nSt. Mary 23 14 -9 -39.1% 13 9 -4 -30.8% 10 6 17 17 0 0.0% 20 18 -2 -10.0% 26 47 21 80.8% 99 105 6 6.1%\nPortland 9 5 -4 -44.4% 7 3 -4 -57.1% 4 2 11 19 8 72.7% 9 5 -4 -44.4% 51 58 7 13.7% 87 90 3 3.4%"
+    }
+  ],
+  "Q3_wanted_registry::docling": [
+    {
+      "meta": {
+        "source_name": "wanted_persons",
+        "pipeline": "docling",
+        "file": "JCF-Wanted_Persons.pdf",
+        "page": 1
+      },
+      "text": "WANTED PERSONS\n[\ue80b Contact Us](https://jcf.gov.jm/contact/)\nDAVE EDWARDS Wanted for Murder LEROY GRAY Wanted for Assault at Common Law ALEX THOMPSON Wanted for Wounding with Intent\nResources V\nCareers Apply for Police Record\nYou are here: Home / Alerts / Wanted Persons\nL\nPATRICK PATTERSON Wanted For: Frau ulent Conversion\nPatrick Patterson Wanted for Fraudulent Conversion\nJermaine Richards Wanted for Murder Derrick Johnson Wanted for Murder Raheem Brown Wanted for Murder\nCHRISTOPHER COMRIE OTHERWISE CALLED 'CHRIS' Wanted Far: Murder\nCHRISTOPHER COMRIE Wanted for Murder DERRICK SHAW Wanted for Murder\nSAMUEL BROWN Wanted for Murder"
+    },
+    {
+      "meta": {
+        "file": "JCF-Missing_Persons.pdf",
+        "pipeline": "docling",
+        "page": 1,
+        "source_name": "missing_persons"
+      },
+      "text": "Police Emergency 119 Crime Stop 311 Tip Line 876-838-3589\nINTERPOL Kingston GOVPortal Police Record FAQs Contact\nHome About News Alerts\n[Contact](https://jcf.gov.jm/contact/)"
+    },
+    {
+      "meta": {
+        "source_name": "wanted_persons",
+        "pipeline": "docling",
+        "page": 1,
+        "file": "JCF-Wanted_Persons.pdf"
+      },
+      "text": "Wanted Persons\nHome About News Alerts\n[Contact](https://jcf.gov.jm/contact/)"
+    },
+    {
+      "meta": {
+        "pipeline": "docling",
+        "source_name": "division_crime_stats",
+        "file": "JCF-Murder-Stats.pdf",
+        "page": 1
+      },
+      "text": "| - |\n St. Andrew North, Murder 2025 = 32. St. Andrew North, Murder 2026 = 9. St. Andrew North, +/- = -23. St. Andrew North, % = -71.9%. St. Andrew North, Shooting 2025 = 41. St. Andrew North, Shooting 2026 = 12. St. Andrew North, +/- = -29. St. Andrew North, % = -70.7%. St. Andrew North, Persons injured 2025 = 17. St. Andrew North, Person Injured 2026 = 8. St. Andrew North, Rape 2025 = 17 2. St. Andrew North, Rape 2026 = . St. Andrew North, +/- = -15 -88.2%. St. Andrew North, % = 51. St. Andrew North, Robbery 2025 Robbery 2026 = 19. St. Andrew North, +/- % = -32 -62.7% 109. St. Andrew North, Break- in 2025 Break- 2026 = 59. St. Andrew North,  = -50. St. Andrew North, In +/- = -45.9% 250. St. Andrew North, % = 101. St."
+    },
+    {
+      "meta": {
+        "pipeline": "docling",
+        "source_name": "wanted_persons",
+        "page": 1,
+        "file": "JCF-Wanted_Persons.pdf"
+      },
+      "text": "Police Emergency 119 Crime Stop 311 Tip Line 876-838-3589\nINTERPOL Kingston GOVPortal Police Record FAQs Contact"
+    }
+  ],
+  "Q4_historical_murders::baseline": [
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "file": "JCF-Murder-Stats.pdf",
+        "source_name": "division_crime_stats",
+        "page": 1
+      },
+      "text": "Grand Total 570 439 -131 -23.0% 581 428 -153 -26.3% 383 276 328 290 -38 -11.6% 621 426 -195 -31.4% 961 836 -125 -13.0% 3061 2419 -642 -21.0%\n11/8/26, 7:47 AM Statistics \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/stats-2/ 1/1"
+    },
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "source_name": "wanted_persons",
+        "file": "JCF-Wanted_Persons.pdf",
+        "page": 1
+      },
+      "text": "Police Emergency 119\nCrime Stop 311\nTip Line 876-838-3589\nINTERPOL Kingston\nGOVPortal\nPolice Record\nFAQs\nContact\nWANTED PERSONS\n\ue80b Contact Us\nDAVE EDWARDS\nWanted for Murder\nLEROY GRAY\nWanted for Assault at\nCommon Law\nALEX THOMPSON\nWanted for Wounding\nwith Intent\nWanted Persons You are here: Home / Alerts / Wanted Persons\nJamaica Constabulary Force\nPeople, Quality and Technology\nHome About\n News Alerts\n Resources\n Careers\nContact\nApply for Police Record\n11/9/26, 4:29 AM Wanted Persons \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/missing-person-2/ 1/4\nDAVE EDWARDS\nOTHERWISE CALLED\n'DARKNESS'\nWanted For: Murder\nFrequents: Jacques Road, Mountain View,\nKingston 3\nLEROY GRAY\nOTHERWISE CALLED\n'BOBO'OR'BROWNCHOPS'\nWanted For: Assault at common law (knife and gun)\nFrequents: N/A\nESM101\nALEX THOMPSON\nWanted For: Wounding with Intent"
+    },
+    {
+      "meta": {
+        "source_name": "division_crime_stats",
+        "file": "JCF-Murder-Stats.pdf",
+        "pipeline": "baseline",
+        "page": 1
+      },
+      "text": "Division Murder 2025 Murder 2026 +/- % Shooting 2025 Shooting 2026 +/- % Persons injured 2025 Person Injured 2026 Rape 2025 Rape 2026 +/- % Robbery 2025 Robbery 2026 +/- % Break- in 2025 Break- In 2026 +/- % Grand Total 2025 Grand Total 2026 +/- %\nWestmoreland 33 23 -10 -30.3% 45 33 -12 -26.7% 23 26 18 16 -2 -11.1% 22 13 -9 -40.9% 25 23 -2 -8.0% 143 108 -35 -24.5%\nHanover 19 14 -5 -26.3% 19 12 -7 -36.8% 6 7 16 9 -7 -43.8% 13 5 -8 -61.5% 34 24 -10 -29.4% 101 64 -37 -36.6%\nSt. James 46 54 8 17.4% 47 50 3 6.4% 36 35 17 19 2 11.8% 59 38 -21 -35.6% 36 62 26 72.2% 205 223 18 8.8%\nTrelawny 11 7 -4 -36.4% 9 7 -2 -22.2% 8 4 13 18 5 38.5% 9 9 0 0.0% 24 19 -5 -20.8% 66 60 -6 -9.1%\nSt. Ann 50 33 -17 -34.0% 30 13 -17 -56.7% 20 11 17 15 -2 -11.8% 52 28 -24 -46.2% 68 80 12 17.6% 217 169 -48 -22.1%\nSt. Mary 23 14 -9 -39.1% 13 9 -4 -30.8% 10 6 17 17 0 0.0% 20 18 -2 -10.0% 26 47 21 80.8% 99 105 6 6.1%\nPortland 9 5 -4 -44.4% 7 3 -4 -57.1% 4 2 11 19 8 72.7% 9 5 -4 -44.4% 51 58 7 13.7% 87 90 3 3.4%"
+    },
+    {
+      "meta": {
+        "source_name": "wanted_persons",
+        "file": "JCF-Wanted_Persons.pdf",
+        "pipeline": "baseline",
+        "page": 3
+      },
+      "text": "JEVAUGHN CAMPBELL\nWanted for Murder &\nWounding with Intent\nDAVE EDWARDS\nWanted for Murder\nCONROY ROBINSON\nWanted for Attempted\nMurder\nCHARLES THOMPSON\nWanted for Wounding\nwith Intent\n11/9/26, 4:29 AM Wanted Persons \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/missing-person-2/ 3/4\nJEVAUGHN CAMPBELL\nOTHERWISE CALLED\n'COOKINGOIL'\nWanted For: Murder and Wounding with intent\nESM10\nDAVE EDWARDS\nOTHERWISE CALLED\n'DARKNESS'\nWanted For: Murder\nESM10\nCONROYROBINSON\nOTHERWISE CALLED\n'KARTEL'\nWanted For: Attempted Murder\nESM10\nCHARLES THOMPSON\nOTHERWISE CALLED\n'TONY'\nWanted For: Wounding with Intent"
+    },
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "source_name": "wanted_persons",
+        "page": 2,
+        "file": "JCF-Wanted_Persons.pdf"
+      },
+      "text": "Patrick Patterson\nWanted for Fraudulent\nConversion\nDerrick Johnson\nWanted for Murder\nRaheem Brown\nWanted for Murder\nJermaine Richards\nWanted for Murder\nCHRISTOPHER COMRIE\nWanted for Murder\nDERRICK SHAW\nWanted for Murder\nSAMUEL BROWN\nWanted for Murder\n11/9/26, 4:29 AM Wanted Persons \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/missing-person-2/ 2/4\n_ESM101\nPATRICKPATTERSON\nWanted For: Fraudulent Conversion\nDERRICKJOHNSON\nOTHERWISECALLED\n'BUSH\u2019\nWanted For: Murder\nFreguents: 7 th St Creenwich Town. Kinaston 13\nRAHEEMBROWN\nOTHERWISECALLED\n'BERGER'\nWanted For:Murder\nFreguents: Crescent Poad Portmore. Downtown\nJERMAINE RICHARDS\nOTHERWISECALLED\n'REECHIE'\nWanted For: Murder\nFreguents: Ashoka Road. Pennwood Road\nCHRISTOPHER COMRIE\nOTHERWISE CALLED\n'CHRIS'\nWanted For: Murder\nESM01\nDERRICKSHAW\nOTHERWISECALLED\n'FIGHTER'\nWanted For: Murder\nFreguents: Pockfort, Yallabs. Trinity Ville\nSAMUEL BROWN\nOTHERWISE CALLED\n'SHATTY/MARK'\nWanted For: Murder"
+    }
+  ],
+  "Q4_historical_murders::docling": [
+    {
+      "meta": {
+        "file": "JCF-Murder-Counts.pdf",
+        "pipeline": "docling",
+        "page": 1,
+        "source_name": "murder_counts"
+      },
+      "text": "1962, MURDER = 63.00. 1963, MURDER = 70.00. 1964, MURDER = 70.00. 1965, MURDER = 65.00. 1966, MURDER = 111.00. 1967, MURDER = 102.00. 1968, MURDER = 110.00. 1969, MURDER = 153.00. 1970, MURDER = 152.00. 1971, MURDER = 145.00. 1972, MURDER = 188.00. 1973, MURDER = 232.00. 1974, MURDER = 195.00. 1975, MURDER = 266.00. 1976, MURDER = 367.00. 1977, MURDER = 409.00. 1978, MURDER = 381.00"
+    },
+    {
+      "meta": {
+        "pipeline": "docling",
+        "page": 2,
+        "source_name": "murder_counts",
+        "file": "JCF-Murder-Counts.pdf"
+      },
+      "text": "1979, MURDER = 351.00. 1980, MURDER = 889.00. 1981, MURDER = 490.00. 1982, MURDER = 405.00. 1983, MURDER = 424.00. 1984, MURDER = 484.00. 1985, MURDER = 434.00. 1986, MURDER = 449.00. 1987, MURDER = 442.00. 1988, MURDER = 414.00. 1989, MURDER = 439.00. 1990, MURDER = 542.00. 1991, MURDER = 561.00. 1992, MURDER = 629.00. 1993, MURDER = 654.00. 1994, MURDER = 690.00. 1995, MURDER = 780.00. 1996, MURDER = 925.00"
+    },
+    {
+      "meta": {
+        "file": "JCF-Murder-Counts.pdf",
+        "source_name": "murder_counts",
+        "pipeline": "docling",
+        "page": 3
+      },
+      "text": "1997, MURDER = 1,038.00. 1998, MURDER = 953.00. 1999, MURDER = 849.00. 2000, MURDER = 887.00. 2001, MURDER = 1,093.00. 2002, MURDER = 1,045.00. 2003, MURDER = 976.00. 2004, MURDER = 1,471.00. 2005, MURDER = 1,674.00. 2006, MURDER = 1,340.00. 2007, MURDER = 1,584.00. 2008, MURDER = 1,620.00. 2009, MURDER = 1,683.00. 2010, MURDER = 1,449.00. 2011, MURDER = 1,133.00. 2012, MURDER = 1,102.00. 2013, MURDER = 1,202.00. 2014, MURDER = 1,006.00"
+    },
+    {
+      "meta": {
+        "file": "JCF-Murder-Stats.pdf",
+        "pipeline": "docling",
+        "source_name": "division_crime_stats",
+        "page": 1
+      },
+      "text": "| - |\n -50.0%. Kingston Central, Shooting 2025 = 11. Kingston Central, Shooting 2026 = 14. Kingston Central, +/- = 3. Kingston Central, % = 27.3%. Kingston Central, Persons injured 2025 = 14. Kingston Central, Person Injured 2026 = 13. Kingston Central, Rape 2025 = 7. Kingston Central, Rape 2026 = 1. Kingston Central, +/- = -6. Kingston Central, % = -85.7% 55. Kingston Central, Robbery 2025 Robbery 2026 = 42. Kingston Central, +/- % = -13 -23.6%. Kingston Central, Break- in 2025 Break- 2026 = 17. Kingston Central,  = 13 -4. Kingston Central, In +/- = -23.5%. Kingston Central, % = 106. Kingston Central, Grand Total 2025 Grand Total 2026 = 78. Kingston Central, +/- = -28. Kingston Central, % = -26.4%. Kingston Eastern, Murder 2025 = 19. Kingston Eastern, Murder 2026 = 24. Kingston Eastern, +/- = 5. Kingston Eastern, % = 26.3%. Kingston Eastern, Shooting 2025"
+    },
+    {
+      "meta": {
+        "file": "JCF-Murder-Stats.pdf",
+        "source_name": "division_crime_stats",
+        "page": 1,
+        "pipeline": "docling"
+      },
+      "text": "| - |\n 2026 = 37. Kingston Western, +/- = 8. Kingston Western, % = 27.6%. Kingston Western, Persons injured 2025 = 22. Kingston Western, Person Injured 2026 = 24. Kingston Western, Rape 2025 = 8. Kingston Western, Rape 2026 = 14. Kingston Western, +/- = 6 75.0%. Kingston Western, % = 5. Kingston Western, Robbery 2025 Robbery 2026 = 9. Kingston Western, +/- % = 4 80.0%. Kingston Western, Break- in 2025 Break- 2026 = 6. Kingston Western,  = 9 3. Kingston Western, In +/- = 50.0%. Kingston Western, % = 78. Kingston Western, Grand Total 2025 Grand Total 2026 = 89. Kingston Western, +/- = 11. Kingston Western, % = 14.1%. St. Andrew Central, Murder 2025 = 26. St. Andrew Central, Murder 2026 = 29. St. Andrew Central, +/- = 3. St. Andrew Central, % = 11.5%. St. Andrew Central, Shooting 2025 = 29. St. Andrew Central, Shooting 2026 = 25. St. Andrew"
+    }
+  ],
+  "Q5_multi_row_section::baseline": [
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "page": 3,
+        "source_name": "traffic_fines",
+        "pipeline": "baseline"
+      },
+      "text": "90 Not Parked With Near Side Closed To The Left As Possible When Not In Motion $5,000 0 N Section 89(4)\n91 Not producing transport emergency cards and manifests upon being requested to by a Constable or other authorized person $175,000 0 N Regulation 291(3)\n92 Obscured Licence Disc $5,000 0 N Section 13(5)\n93 Obscured Registration Plate $5,000 0 N Section 13(5)\n94 Obstructing Traffic $5,000 0 N Section 93(3)\n95 Operating a driving school without being licensed $50,000 0 N Regulation 183(2)\n96 Operating a motor cycle on a road where any goods carried theron exceeds prescribed projection $10,000 0 N Regulation 257(3)\n97 Operating a motor vehicle that requires a special permit without obtaining such special permit $50,000 0 N Regulation 113(7)\n98 Operating Motor Vehicle Contrary To Terms and Conditions Of Licence $10,000 0 N Section 13(5)  \n99 Operating Motor Vehicle Contrary To Terms Of Licence Issued To Dealer. $10,000 0 N Section 13(4)"
+    },
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "source_name": "traffic_fines",
+        "page": 2,
+        "pipeline": "baseline"
+      },
+      "text": "68 Failing to prominently display license or certified copy at driving school $10,000 0 N Regulation 188(2)\n69 Failing To Remain Stationery When Stopped By School Crossing Warden $12,000 6 N Section 81(3)(b)\n70 Failing To Stop Or Observe Provisions Of A Pedestrian Crossing $10,000 4 N Section 83(3)\n71 Failing to use emergency warning sign $5,000 0 N Regulation 262(6)\n72 Failing To Yield Right Of Way at Pedestrian Crossing $10,000 4 N Section 83(3) \n73 Failing to yield right of way to emergency vehicles $25,000 0 N Regulation 282(3)\n74 Fitting or using lamp fitted in contravention of the Regulations $10,000 0 N Regulation 85(9)\n75 Fraudulent Use Of Registration Plate or Decal $10,000 0 N Section 13(3)\n76 Leaving Motor Vehicle Unattended Without Stopping Engine $3,000 0 N Section 89(4)\n77 Leaving/Abandoning Motor Vehicle On Road Causing Obstruction $5,000 0 N Section 94(1)\n78 Licence Disc Not Affixed $5,000 0 N Section 13(5)\n79 More Person On Motor Cycle $5,000 3 N Section 67(2)"
+    },
+    {
+      "meta": {
+        "source_name": "traffic_fines",
+        "pipeline": "baseline",
+        "file": "JCF-Fines.pdf",
+        "page": 1
+      },
+      "text": "CONS# DESCRIPTION FINE AMOUNTPOINTSMCA SECTION OF RTA/REGULATIONS\n1 Aid And Abet No Driver\u2019s Licence or Permit $15,000 0 N Section 20(4) \n2 Aid And Abet Operating Motor Vehicle Contrary To The Terms Of Insurance Coverage While Acting As A Driving Instructor $30,000 0 N Regulation 180(2)\n3 Body Protruding $5,000 0 N Regulation 261(4)\n4 Breach of special permit $30,000 0 N Regulation 113(8)\n5 Careless Driving Causing Collision $25,000 10 N Section 59(1)\n6 Careless Driving Where No Collision Occurs $11,000 4 N Section 59(1)\n7\nCarrying dangerous goods without the transport emergency \ncards and manifest  Or Not Producing Emergency Cards And \nManifests Upon Being Requested  By A Constable Or Other \nAuthorized Person \n$175,000 0 N Regulation 291(3)\n8 Carrying passenger on motor cycle on any part other than the sidecar $5,000 0 N Regulation 261(4)\n9 Carrying Person Otherwise Than By Sitting Astride On Motor Cycle $5,000 0 N Section 67(2)"
+    },
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "file": "JCF-Fines.pdf",
+        "page": 2,
+        "source_name": "traffic_fines"
+      },
+      "text": "59 Failing To Keep Left Or Nearside Of The Road When Being Overtaken $5,000 3 N Section 57(5)(a)\n60 Failing To Keep Right Or Offside Of Other Traffic Whilst Overtaking $5,000 3 N Section 57(5)(b)\n61 Failing to label protective device $5,000 0 N Regulation 276(4)\n62 Failing To Obey Constable Command $5,000 1 N Section 91(2)\n63 Failing To Observe Silent Zone $5,000 2 N Section 75(1) \n64 Failing To Observe Stop For Crossing When Required By A School Crossing Warden $12,000 6 N Section 81(3)(a)\n65 Failing To Place Motor Vehicle Not In Motion As Indicated By Constable Or By Notice Issued By The Authority $5,000 0 N Section 89(4)\n66 Failing To Place Motor Vehicle When Not In Motion In A Safe Position $5,000 0 N Section 89(4)\n67 Failing To Produce Driver\u2019s Licence/Permit At Constable\u2019s Request $2,000 0 N Section 20(4)\n68 Failing to prominently display license or certified copy at driving school $10,000 0 N Regulation 188(2)"
+    },
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "pipeline": "baseline",
+        "page": 2,
+        "source_name": "traffic_fines"
+      },
+      "text": "44 Failing To Bring Motor Vehicle To A Full Stop Where No Traffic Sign is Posted Or Constable is Assigned $10,000 0 N Section 54(4)(a)(ii)\n45 Failing To Comply With Other Traffic  Signs $6,000 3 N Section 52(2)(b)\n46\nFailing To Comply With Requirement To Off-Load Vehicle When \nVehicle Is Found To Be Above Prescribed Laden Weight In A \nManner So As Not To Obstruct Traffic  \n$7,000 0 N Section 104(3)\n47 Failing To Comply With Terms And Conditions Of Driver\u2019s Licence $6,000 2 N Section 27(3)\n48 Failing To Comply With Terms And Conditions Of Learner\u2019s Permit $6,000 2 N Section 24(4)\n49 Failing To Comply With Terms Of Condition Of Driver\u2019s Licence During First Twelve (12) Months $6,000 2 N Section 27(3)\n50 Failing To Comply With Traffic Sign In Construction Zone $10,000 3 N Section 77(3)\n51 Failing To Comply With Traffic Sign In School Zone $10,000 2 N Section 76(4)\n52\nFailing To Comply With Traffic Signs Or Direction Of Constable \nBefore Turning Into or Crossing a Major Road Where Roadway"
+    }
+  ],
+  "Q5_multi_row_section::docling": [
+    {
+      "meta": {
+        "page": 3,
+        "pipeline": "docling",
+        "file": "JCF-Fines.pdf",
+        "source_name": "traffic_fines"
+      },
+      "text": "| - |\n 95, 4 = N. 95, 5 = Regulation 183(2). 96, 1 = Operating a motor cycle on a road where any goods carried theron exceeds prescribed projection. 96, 2 = $10,000. 96, 3 = 0. 96, 4 = N. 96, 5 = Regulation 257(3). 97, 1 = Operating a motor vehicle that requires a special permit without obtaining such special permit. 97, 2 = $50,000. 97, 3 = 0. 97, 4 = N. 97, 5 = Regulation 113(7). 98, 1 = Operating Motor Vehicle Contrary To Terms and Conditions Of Licence. 98, 2 = $10,000. 98, 3 = 0. 98, 4 = N. 98, 5 = Section 13(5). 99, 1 = Operating Motor Vehicle Contrary To Terms Of Licence Issued To Dealer.. 99, 2 = $10,000. 99, 3 = 0. 99, 4 = N. 99, 5 = Section 13(4). 100, 1 = Operating motor vehicle contrary to the terms of Insurance coverage while acting as a driving instructor. 100, 2 = $30,000. 100, 3 = 0. 100, 4 ="
+    },
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "source_name": "traffic_fines",
+        "page": 2,
+        "pipeline": "docling"
+      },
+      "text": "| - |\n 0. 74, 4 = N. 74, 5 = Regulation 85(9). 75, 1 = Fraudulent Use Of Registration Plate or Decal. 75, 2 = $10,000. 75, 3 = 0. 75, 4 = N. 75, 5 = Section 13(3). 76, 1 = Leaving Motor Vehicle Unattended Without Stopping Engine. 76, 2 = $3,000. 76, 3 = 0. 76, 4 = N. 76, 5 = Section 89(4). 77, 1 = Leaving/Abandoning Motor Vehicle On Road Causing Obstruction. 77, 2 = $5,000. 77, 3 = 0. 77, 4 = N. 77, 5 = Section 94(1). 78, 1 = Licence Disc Not Affixed. 78, 2 = $5,000. 78, 3 = 0. 78, 4 = N. 78, 5 = Section 13(5). 79, 1 = More Person On Motor Cycle. 79, 2 = $5,000. 79, 3 = 3. 79, 4 = N. 79, 5 = Section 67(2). 80, 1 = No Brake Light. 80, 2 = $5,000. 80,"
+    },
+    {
+      "meta": {
+        "page": 2,
+        "source_name": "traffic_fines",
+        "pipeline": "docling",
+        "file": "JCF-Fines.pdf"
+      },
+      "text": "| - |\n Observe Stop For Crossing When Required By A School Crossing Warden. 64, 2 = $12,000. 64, 3 = 6. 64, 4 = N. 64, 5 = Section 81(3)(a). 65, 1 = Failing To Place Motor Vehicle Not In Motion As Indicated By Constable Or By Notice Issued By The Authority. 65, 2 = $5,000. 65, 3 = 0. 65, 4 = N. 65, 5 = Section 89(4). 66, 1 = Failing To Place Motor Vehicle When Not In Motion In A Safe Position. 66, 2 = $5,000. 66, 3 = 0. 66, 4 = N. 66, 5 = Section 89(4). 67, 1 = Failing To Produce Driver's Licence/Permit At Constable's Request. 67, 2 = $2,000. 67, 3 = 0. 67, 4 = N. 67, 5 = Section 20(4). 68, 1 = Failing to prominently display license or certified copy at driving school. 68, 2 = $10,000. 68, 3 = 0. 68, 4 = N. 68, 5 = Regulation 188(2). 69, 1 = Failing To"
+    },
+    {
+      "meta": {
+        "source_name": "traffic_fines",
+        "pipeline": "docling",
+        "page": 3,
+        "file": "JCF-Fines.pdf"
+      },
+      "text": "| - |\n| 90, 1 = Not Parked With Near Side Closed To The Left As Possible When Not In Motion. 90, 2 = $5,000. 90, 3 = 0. 90, 4 = N. 90, 5 = Section 89(4). 91, 1 = Not producing transport emergency cards and manifests upon being requested to by a Constable or other authorized person. 91, 2 = $175,000. 91, 3 = 0. 91, 4 = N. 91, 5 = Regulation 291(3). 92, 1 = Obscured Licence Disc. 92, 2 = $5,000. 92, 3 = 0. 92, 4 = N. 92, 5 = Section 13(5). 93, 1 = Obscured Registration Plate. 93, 2 = $5,000. 93, 3 = 0. 93, 4 = N. 93, 5 = Section 13(5). 94, 1 = Obstructing Traffic. 94, 2 = $5,000. 94, 3 = 0. 94, 4 = N. 94, 5 = Section 93(3). 95, 1 = Operating a driving school without being licensed. 95, 2 = $50,000. 95, 3 = 0."
+    },
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "page": 1,
+        "pipeline": "docling",
+        "source_name": "traffic_fines"
+      },
+      "text": "| - |\n Careless Driving Where No Collision Occurs. 6, FINE = $11,000. 6, POINTS = 4. 6, MCA = N. 6, SECTION OF RTA/REGULATIONS = Section 59(1). 7, DESCRIPTION = Carrying dangerous goods without the transport emergency cards and manifest Or Not Producing Emergency Cards And Manifests Upon Being Requested By A Constable Or Other. 7, FINE = $175,000. 7, POINTS = 0. 7, MCA = N. 7, SECTION OF RTA/REGULATIONS = Regulation 291(3). 8, DESCRIPTION = Authorized Person Carrying passenger on motor cycle on any part other than the sidecar. 8, FINE = $5,000. 8, POINTS = 0. 8, MCA = N. 8, SECTION OF RTA/REGULATIONS = Regulation 261(4). 9, DESCRIPTION = Carrying Person Otherwise Than By Sitting Astride On Motor Cycle. 9, FINE = $5,000. 9, POINTS = 0. 9, MCA = N. 9, SECTION OF RTA/REGULATIONS = Section 67(2). 10, DESCRIPTION = Causing Motor Cycle To Be Driven On One Wheel Only. 10, FINE = $5,000. 10, POINTS = 3. 10, MCA ="
+    }
+  ],
+  "Q6_page_break_row::baseline": [
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "page": 2,
+        "file": "JCF-Fines.pdf",
+        "source_name": "traffic_fines"
+      },
+      "text": "44 Failing To Bring Motor Vehicle To A Full Stop Where No Traffic Sign is Posted Or Constable is Assigned $10,000 0 N Section 54(4)(a)(ii)\n45 Failing To Comply With Other Traffic  Signs $6,000 3 N Section 52(2)(b)\n46\nFailing To Comply With Requirement To Off-Load Vehicle When \nVehicle Is Found To Be Above Prescribed Laden Weight In A \nManner So As Not To Obstruct Traffic  \n$7,000 0 N Section 104(3)\n47 Failing To Comply With Terms And Conditions Of Driver\u2019s Licence $6,000 2 N Section 27(3)\n48 Failing To Comply With Terms And Conditions Of Learner\u2019s Permit $6,000 2 N Section 24(4)\n49 Failing To Comply With Terms Of Condition Of Driver\u2019s Licence During First Twelve (12) Months $6,000 2 N Section 27(3)\n50 Failing To Comply With Traffic Sign In Construction Zone $10,000 3 N Section 77(3)\n51 Failing To Comply With Traffic Sign In School Zone $10,000 2 N Section 76(4)\n52\nFailing To Comply With Traffic Signs Or Direction Of Constable \nBefore Turning Into or Crossing a Major Road Where Roadway"
+    },
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "page": 2,
+        "file": "JCF-Fines.pdf",
+        "source_name": "traffic_fines"
+      },
+      "text": "68 Failing to prominently display license or certified copy at driving school $10,000 0 N Regulation 188(2)\n69 Failing To Remain Stationery When Stopped By School Crossing Warden $12,000 6 N Section 81(3)(b)\n70 Failing To Stop Or Observe Provisions Of A Pedestrian Crossing $10,000 4 N Section 83(3)\n71 Failing to use emergency warning sign $5,000 0 N Regulation 262(6)\n72 Failing To Yield Right Of Way at Pedestrian Crossing $10,000 4 N Section 83(3) \n73 Failing to yield right of way to emergency vehicles $25,000 0 N Regulation 282(3)\n74 Fitting or using lamp fitted in contravention of the Regulations $10,000 0 N Regulation 85(9)\n75 Fraudulent Use Of Registration Plate or Decal $10,000 0 N Section 13(3)\n76 Leaving Motor Vehicle Unattended Without Stopping Engine $3,000 0 N Section 89(4)\n77 Leaving/Abandoning Motor Vehicle On Road Causing Obstruction $5,000 0 N Section 94(1)\n78 Licence Disc Not Affixed $5,000 0 N Section 13(5)\n79 More Person On Motor Cycle $5,000 3 N Section 67(2)"
+    },
+    {
+      "meta": {
+        "source_name": "traffic_fines",
+        "file": "JCF-Fines.pdf",
+        "page": 2,
+        "pipeline": "baseline"
+      },
+      "text": "59 Failing To Keep Left Or Nearside Of The Road When Being Overtaken $5,000 3 N Section 57(5)(a)\n60 Failing To Keep Right Or Offside Of Other Traffic Whilst Overtaking $5,000 3 N Section 57(5)(b)\n61 Failing to label protective device $5,000 0 N Regulation 276(4)\n62 Failing To Obey Constable Command $5,000 1 N Section 91(2)\n63 Failing To Observe Silent Zone $5,000 2 N Section 75(1) \n64 Failing To Observe Stop For Crossing When Required By A School Crossing Warden $12,000 6 N Section 81(3)(a)\n65 Failing To Place Motor Vehicle Not In Motion As Indicated By Constable Or By Notice Issued By The Authority $5,000 0 N Section 89(4)\n66 Failing To Place Motor Vehicle When Not In Motion In A Safe Position $5,000 0 N Section 89(4)\n67 Failing To Produce Driver\u2019s Licence/Permit At Constable\u2019s Request $2,000 0 N Section 20(4)\n68 Failing to prominently display license or certified copy at driving school $10,000 0 N Regulation 188(2)"
+    },
+    {
+      "meta": {
+        "page": 2,
+        "pipeline": "baseline",
+        "file": "JCF-Fines.pdf",
+        "source_name": "traffic_fines"
+      },
+      "text": "52\nFailing To Comply With Traffic Signs Or Direction Of Constable \nBefore Turning Into or Crossing a Major Road Where Roadway \nIs Not Controlled By Traffic Light\n$10,000 0 N Section 54(4)(a)(i)\n53 Failing To Fit Mechanical or illuminated Device (No indicator) $2,500 2 N Section 90(6)\n54\nFailing To Give Appropriate Signal When Approaching A \nConstable At Road Junction To Indicate Which Direction Driver \nWill Go\n$2,500 2 N Section 90(6)\n55 Failing To Give Signal To Stop $2,500 2 N Section 90(6)\n56 Failing To Give Turning Signal (Failing to Indicate) $2,500 2 N Section 90(6)\n57 Failing to have certificate showing exemption from wearing seatbelt $5,000 0 N Regulation 281(3)\n58 Failing to inform police of route where radioactive or infectious goods will be transported at least five days before transportation $25,000 0 N Regulation 294(2)\n59 Failing To Keep Left Or Nearside Of The Road When Being Overtaken $5,000 3 N Section 57(5)(a)"
+    },
+    {
+      "meta": {
+        "page": 3,
+        "source_name": "traffic_fines",
+        "file": "JCF-Fines.pdf",
+        "pipeline": "baseline"
+      },
+      "text": "90 Not Parked With Near Side Closed To The Left As Possible When Not In Motion $5,000 0 N Section 89(4)\n91 Not producing transport emergency cards and manifests upon being requested to by a Constable or other authorized person $175,000 0 N Regulation 291(3)\n92 Obscured Licence Disc $5,000 0 N Section 13(5)\n93 Obscured Registration Plate $5,000 0 N Section 13(5)\n94 Obstructing Traffic $5,000 0 N Section 93(3)\n95 Operating a driving school without being licensed $50,000 0 N Regulation 183(2)\n96 Operating a motor cycle on a road where any goods carried theron exceeds prescribed projection $10,000 0 N Regulation 257(3)\n97 Operating a motor vehicle that requires a special permit without obtaining such special permit $50,000 0 N Regulation 113(7)\n98 Operating Motor Vehicle Contrary To Terms and Conditions Of Licence $10,000 0 N Section 13(5)  \n99 Operating Motor Vehicle Contrary To Terms Of Licence Issued To Dealer. $10,000 0 N Section 13(4)"
+    }
+  ],
+  "Q6_page_break_row::docling": [
+    {
+      "meta": {
+        "page": 2,
+        "source_name": "traffic_fines",
+        "file": "JCF-Fines.pdf",
+        "pipeline": "docling"
+      },
+      "text": "| - |\n Observe Stop For Crossing When Required By A School Crossing Warden. 64, 2 = $12,000. 64, 3 = 6. 64, 4 = N. 64, 5 = Section 81(3)(a). 65, 1 = Failing To Place Motor Vehicle Not In Motion As Indicated By Constable Or By Notice Issued By The Authority. 65, 2 = $5,000. 65, 3 = 0. 65, 4 = N. 65, 5 = Section 89(4). 66, 1 = Failing To Place Motor Vehicle When Not In Motion In A Safe Position. 66, 2 = $5,000. 66, 3 = 0. 66, 4 = N. 66, 5 = Section 89(4). 67, 1 = Failing To Produce Driver's Licence/Permit At Constable's Request. 67, 2 = $2,000. 67, 3 = 0. 67, 4 = N. 67, 5 = Section 20(4). 68, 1 = Failing to prominently display license or certified copy at driving school. 68, 2 = $10,000. 68, 3 = 0. 68, 4 = N. 68, 5 = Regulation 188(2). 69, 1 = Failing To"
+    },
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "pipeline": "docling",
+        "page": 2,
+        "source_name": "traffic_fines"
+      },
+      "text": "| - |\n| 44, 1 = Failing To Bring Motor Vehicle To A Full Stop Where No Traffic Sign is Posted Or Constable is Assigned. 44, 2 = $10,000. 44, 3 = 0. 44, 4 = N. 44, 5 = Section 54(4)(a)(ii). 45, 1 = Failing To Comply With Other Traffic Signs. 45, 2 = $6,000. 45, 3 = 3. 45, 4 = N. 45, 5 = Section 52(2)(b). 46, 1 = Failing To Comply With Requirement To Off-Load Vehicle When Vehicle Is Found To Be Above Prescribed Laden Weight In A Manner So As Not To Obstruct Traffic. 46, 2 = $7,000. 46, 3 = 0. 46, 4 = N. 46, 5 = Section 104(3). 47, 1 = Failing To Comply With Terms And Conditions Of Driver's Licence. 47, 2 = $6,000. 47, 3 = 2. 47, 4 = N. 47, 5 = Section 27(3). 48, 1 = Failing To Comply With Terms And Conditions Of Learner's Permit. 48, 2 = $6,000. 48,"
+    },
+    {
+      "meta": {
+        "file": "JCF-Fines.pdf",
+        "pipeline": "docling",
+        "page": 2,
+        "source_name": "traffic_fines"
+      },
+      "text": "| - |\n 3 = 2. 48, 4 = N. 48, 5 = Section 24(4). 49, 1 = Failing To Comply With Terms Of Condition Of Driver's Licence During First Twelve (12) Months. 49, 2 = $6,000. 49, 3 = 2. 49, 4 = N. 49, 5 = Section 27(3). 50, 1 = Failing To Comply With Traffic Sign. 50, 2 = $10,000. 50, 3 = 3. 50, 4 = N. 50, 5 = Section 77(3). 51, 1 = In Construction Zone Failing To Comply With Traffic Sign In School Zone. 51, 2 = $10,000. 51, 3 = 2. 51, 4 = N. 51, 5 = Section 76(4). 52, 1 = Failing To Comply With Traffic Signs Or Direction Of Constable Before Turning Into or Crossing a Major Road Where Roadway Is Not Controlled By Traffic Light. 52, 2 = $10,000. 52, 3 = 0. 52, 4 = N. 52, 5 = Section 54(4)(a)(i). 53, 1 = Failing To Fit Mechanical or illuminated Device (No indicator). 53, 2 ="
+    },
+    {
+      "meta": {
+        "page": 2,
+        "pipeline": "docling",
+        "source_name": "traffic_fines",
+        "file": "JCF-Fines.pdf"
+      },
+      "text": "| - |\n 0. 74, 4 = N. 74, 5 = Regulation 85(9). 75, 1 = Fraudulent Use Of Registration Plate or Decal. 75, 2 = $10,000. 75, 3 = 0. 75, 4 = N. 75, 5 = Section 13(3). 76, 1 = Leaving Motor Vehicle Unattended Without Stopping Engine. 76, 2 = $3,000. 76, 3 = 0. 76, 4 = N. 76, 5 = Section 89(4). 77, 1 = Leaving/Abandoning Motor Vehicle On Road Causing Obstruction. 77, 2 = $5,000. 77, 3 = 0. 77, 4 = N. 77, 5 = Section 94(1). 78, 1 = Licence Disc Not Affixed. 78, 2 = $5,000. 78, 3 = 0. 78, 4 = N. 78, 5 = Section 13(5). 79, 1 = More Person On Motor Cycle. 79, 2 = $5,000. 79, 3 = 3. 79, 4 = N. 79, 5 = Section 67(2). 80, 1 = No Brake Light. 80, 2 = $5,000. 80,"
+    },
+    {
+      "meta": {
+        "source_name": "traffic_fines",
+        "file": "JCF-Fines.pdf",
+        "pipeline": "docling",
+        "page": 1
+      },
+      "text": "| - |\n Careless Driving Where No Collision Occurs. 6, FINE = $11,000. 6, POINTS = 4. 6, MCA = N. 6, SECTION OF RTA/REGULATIONS = Section 59(1). 7, DESCRIPTION = Carrying dangerous goods without the transport emergency cards and manifest Or Not Producing Emergency Cards And Manifests Upon Being Requested By A Constable Or Other. 7, FINE = $175,000. 7, POINTS = 0. 7, MCA = N. 7, SECTION OF RTA/REGULATIONS = Regulation 291(3). 8, DESCRIPTION = Authorized Person Carrying passenger on motor cycle on any part other than the sidecar. 8, FINE = $5,000. 8, POINTS = 0. 8, MCA = N. 8, SECTION OF RTA/REGULATIONS = Regulation 261(4). 9, DESCRIPTION = Carrying Person Otherwise Than By Sitting Astride On Motor Cycle. 9, FINE = $5,000. 9, POINTS = 0. 9, MCA = N. 9, SECTION OF RTA/REGULATIONS = Section 67(2). 10, DESCRIPTION = Causing Motor Cycle To Be Driven On One Wheel Only. 10, FINE = $5,000. 10, POINTS = 3. 10, MCA ="
+    }
+  ],
+  "Q7_ocr_only_fact::baseline": [
+    {
+      "meta": {
+        "file": "JCF-Wanted_Persons.pdf",
+        "pipeline": "baseline",
+        "page": 3,
+        "source_name": "wanted_persons"
+      },
+      "text": "JEVAUGHN CAMPBELL\nWanted for Murder &\nWounding with Intent\nDAVE EDWARDS\nWanted for Murder\nCONROY ROBINSON\nWanted for Attempted\nMurder\nCHARLES THOMPSON\nWanted for Wounding\nwith Intent\n11/9/26, 4:29 AM Wanted Persons \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/missing-person-2/ 3/4\nJEVAUGHN CAMPBELL\nOTHERWISE CALLED\n'COOKINGOIL'\nWanted For: Murder and Wounding with intent\nESM10\nDAVE EDWARDS\nOTHERWISE CALLED\n'DARKNESS'\nWanted For: Murder\nESM10\nCONROYROBINSON\nOTHERWISE CALLED\n'KARTEL'\nWanted For: Attempted Murder\nESM10\nCHARLES THOMPSON\nOTHERWISE CALLED\n'TONY'\nWanted For: Wounding with Intent"
+    },
+    {
+      "meta": {
+        "file": "JCF-Wanted_Persons.pdf",
+        "source_name": "wanted_persons",
+        "pipeline": "baseline",
+        "page": 1
+      },
+      "text": "Police Emergency 119\nCrime Stop 311\nTip Line 876-838-3589\nINTERPOL Kingston\nGOVPortal\nPolice Record\nFAQs\nContact\nWANTED PERSONS\n\ue80b Contact Us\nDAVE EDWARDS\nWanted for Murder\nLEROY GRAY\nWanted for Assault at\nCommon Law\nALEX THOMPSON\nWanted for Wounding\nwith Intent\nWanted Persons You are here: Home / Alerts / Wanted Persons\nJamaica Constabulary Force\nPeople, Quality and Technology\nHome About\n News Alerts\n Resources\n Careers\nContact\nApply for Police Record\n11/9/26, 4:29 AM Wanted Persons \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/missing-person-2/ 1/4\nDAVE EDWARDS\nOTHERWISE CALLED\n'DARKNESS'\nWanted For: Murder\nFrequents: Jacques Road, Mountain View,\nKingston 3\nLEROY GRAY\nOTHERWISE CALLED\n'BOBO'OR'BROWNCHOPS'\nWanted For: Assault at common law (knife and gun)\nFrequents: N/A\nESM101\nALEX THOMPSON\nWanted For: Wounding with Intent"
+    },
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "page": 3,
+        "source_name": "missing_persons",
+        "file": "JCF-Missing_Persons.pdf"
+      },
+      "text": "home wearing a red cap, blue shirt,\nand blue sweat pants.\nHe is of dark complexion, slim build,\nand is approximately 182 centimetres\n(6 feet) tall.\nCONTACT THE OCHO RIOS\nPOLICE AT 876-974-2533\nVISIT THE NEAREST POLICE STATION\nJAMAICA\nMISSING\nCONSTABULARY\nFORCE\nRule of Law \u00b7 Respect for All \u2022 A Force for Good\nRohjay Dennis\nAge: 29\nReports from the Denham Town\nPolice are that on May 18, 2026 at\nabout 11:43 a.m., Rohjay was last seen\nusing a popular social media\nplatform. His mode of dress at the\ntime he went missing is unknown.\nHe is of brown complexion, slim\nbuild, and is approximately 170\ncentimetres (5 feet 7 inches) tall.\nCONTACT THE DENHAM TOWN\nPOLICE AT 876-922-6441\nVISIT THE NEAREST POLICE STATION"
+    },
+    {
+      "meta": {
+        "source_name": "missing_persons",
+        "file": "JCF-Missing_Persons.pdf",
+        "pipeline": "baseline",
+        "page": 3
+      },
+      "text": "Danisha Wildman\nfemale, 17\nOswald Golding\nmale, 81\nRohjay Dennis\nmale, 29\n11/9/26, 4:35 AM Alerts \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/ 3/6\nJAMAICA\nMISSING\nCONSTABULARY\nFORCE\nRule of Law \u2022 Respect for All \u2022 A Force for Good\nDanisha Wildman\nAge: 17\nReports from the Granville Police\nare that Danisha was last seen on\nJune 06, 2026 at about 7:50pm\nwearing a white T- Shirt and blue\njeans shorts.\nShe is of dark complexion , stout build\nand 160 centimetres (5 feet 3 inches)\ntall.\nCONTACT THE GRANVILLE\nPOLICE AT 876-925-2039\nVISIT THE NEAREST POLICE STATION\nJAMAICA\nMISSING\nCONSTABULARY\nFORCE\nRule of Law \u2022 Respect for All \u00b7 A Force for Good\nOswald Golding\nAge: 81\nReports from the Ocho Rios Police\nare that on June 06, 2026 at about\n4:30 p.m., Golding was last seen at\nhome wearing a red cap, blue shirt,\nand blue sweat pants.\nHe is of dark complexion, slim build,\nand is approximately 182 centimetres\n(6 feet) tall.\nCONTACT THE OCHO RIOS\nPOLICE AT 876-974-2533"
+    },
+    {
+      "meta": {
+        "source_name": "wanted_persons",
+        "file": "JCF-Wanted_Persons.pdf",
+        "pipeline": "baseline",
+        "page": 2
+      },
+      "text": "Patrick Patterson\nWanted for Fraudulent\nConversion\nDerrick Johnson\nWanted for Murder\nRaheem Brown\nWanted for Murder\nJermaine Richards\nWanted for Murder\nCHRISTOPHER COMRIE\nWanted for Murder\nDERRICK SHAW\nWanted for Murder\nSAMUEL BROWN\nWanted for Murder\n11/9/26, 4:29 AM Wanted Persons \u2013 Jamaica Constabulary Force\nhttps://jcf.gov.jm/missing-person-3/missing-person-2/ 2/4\n_ESM101\nPATRICKPATTERSON\nWanted For: Fraudulent Conversion\nDERRICKJOHNSON\nOTHERWISECALLED\n'BUSH\u2019\nWanted For: Murder\nFreguents: 7 th St Creenwich Town. Kinaston 13\nRAHEEMBROWN\nOTHERWISECALLED\n'BERGER'\nWanted For:Murder\nFreguents: Crescent Poad Portmore. Downtown\nJERMAINE RICHARDS\nOTHERWISECALLED\n'REECHIE'\nWanted For: Murder\nFreguents: Ashoka Road. Pennwood Road\nCHRISTOPHER COMRIE\nOTHERWISE CALLED\n'CHRIS'\nWanted For: Murder\nESM01\nDERRICKSHAW\nOTHERWISECALLED\n'FIGHTER'\nWanted For: Murder\nFreguents: Pockfort, Yallabs. Trinity Ville\nSAMUEL BROWN\nOTHERWISE CALLED\n'SHATTY/MARK'\nWanted For: Murder"
+    }
+  ],
+  "Q7_ocr_only_fact::docling": [
+    {
+      "meta": {
+        "page": 3,
+        "pipeline": "docling",
+        "file": "JCF-Wanted_Persons.pdf",
+        "source_name": "wanted_persons"
+      },
+      "text": "DAVE EDWARDS\nWanted for Murder\nCONROY ROBINSON Wanted for Attempted Murder"
+    },
+    {
+      "meta": {
+        "page": 1,
+        "pipeline": "docling",
+        "source_name": "wanted_persons",
+        "file": "JCF-Wanted_Persons.pdf"
+      },
+      "text": "WANTED PERSONS\n[\ue80b Contact Us](https://jcf.gov.jm/contact/)\nDAVE EDWARDS Wanted for Murder LEROY GRAY Wanted for Assault at Common Law ALEX THOMPSON Wanted for Wounding with Intent\nResources V\nCareers Apply for Police Record\nYou are here: Home / Alerts / Wanted Persons\nL\nPATRICK PATTERSON Wanted For: Frau ulent Conversion\nPatrick Patterson Wanted for Fraudulent Conversion\nJermaine Richards Wanted for Murder Derrick Johnson Wanted for Murder Raheem Brown Wanted for Murder\nCHRISTOPHER COMRIE OTHERWISE CALLED 'CHRIS' Wanted Far: Murder\nCHRISTOPHER COMRIE Wanted for Murder DERRICK SHAW Wanted for Murder\nSAMUEL BROWN Wanted for Murder"
+    },
+    {
+      "meta": {
+        "file": "JCF-Wanted_Persons.pdf",
+        "page": 3,
+        "source_name": "wanted_persons",
+        "pipeline": "docling"
+      },
+      "text": "CHARLES THOMPSON\nWanted for Wounding with Intent The Jamaica Constabulary Force, established 1867 - serving and protecting with integrity, professionalism and modern technology.\n\"People, Quality and Technology\"\n\u00a9 2026 Jamaica Constabulary Force. All rights reserved.\nTHE FORCE, 1 = SERVICES. THE FORCE, 2 = PUBLIC. Leadership, 1 = Apply for Police Record. Leadership, 2 = News & Alerts. Mission, Vision & Ranks, 1 = Police Record. Mission, Vision & Ranks, 2 = Curfews. History, 1 = Missing Persons. History, 2 = Statistics. INTERPOL Kingston, 1 = CISOCA Contacts. INTERPOL Kingston, 2 = Careers. Careers, 1 = Domestic Violence. Careers, 2 = FAQs\nEmergency 119 \u00b7 Crime Stop 311 \u00b7 Tip Line 876-838-3589"
+    },
+    {
+      "meta": {
+        "page": 1,
+        "pipeline": "docling",
+        "file": "JCF-Wanted_Persons.pdf",
+        "source_name": "wanted_persons"
+      },
+      "text": "Police Emergency 119 Crime Stop 311 Tip Line 876-838-3589\nINTERPOL Kingston GOVPortal Police Record FAQs Contact"
+    },
+    {
+      "meta": {
+        "file": "JCF-Missing_Persons.pdf",
+        "pipeline": "docling",
+        "page": 1,
+        "source_name": "missing_persons"
+      },
+      "text": "Police Emergency 119 Crime Stop 311 Tip Line 876-838-3589\nINTERPOL Kingston GOVPortal Police Record FAQs Contact\nHome About News Alerts\n[Contact](https://jcf.gov.jm/contact/)"
+    }
+  ],
+  "Q8_column_mapping::baseline": [
+    {
+      "meta": {
+        "page": 1,
+        "pipeline": "baseline",
+        "source_name": "division_crime_stats",
+        "file": "JCF-Murder-Stats.pdf"
+      },
+      "text": "Division Murder 2025 Murder 2026 +/- % Shooting 2025 Shooting 2026 +/- % Persons injured 2025 Person Injured 2026 Rape 2025 Rape 2026 +/- % Robbery 2025 Robbery 2026 +/- % Break- in 2025 Break- In 2026 +/- % Grand Total 2025 Grand Total 2026 +/- %\nWestmoreland 33 23 -10 -30.3% 45 33 -12 -26.7% 23 26 18 16 -2 -11.1% 22 13 -9 -40.9% 25 23 -2 -8.0% 143 108 -35 -24.5%\nHanover 19 14 -5 -26.3% 19 12 -7 -36.8% 6 7 16 9 -7 -43.8% 13 5 -8 -61.5% 34 24 -10 -29.4% 101 64 -37 -36.6%\nSt. James 46 54 8 17.4% 47 50 3 6.4% 36 35 17 19 2 11.8% 59 38 -21 -35.6% 36 62 26 72.2% 205 223 18 8.8%\nTrelawny 11 7 -4 -36.4% 9 7 -2 -22.2% 8 4 13 18 5 38.5% 9 9 0 0.0% 24 19 -5 -20.8% 66 60 -6 -9.1%\nSt. Ann 50 33 -17 -34.0% 30 13 -17 -56.7% 20 11 17 15 -2 -11.8% 52 28 -24 -46.2% 68 80 12 17.6% 217 169 -48 -22.1%\nSt. Mary 23 14 -9 -39.1% 13 9 -4 -30.8% 10 6 17 17 0 0.0% 20 18 -2 -10.0% 26 47 21 80.8% 99 105 6 6.1%\nPortland 9 5 -4 -44.4% 7 3 -4 -57.1% 4 2 11 19 8 72.7% 9 5 -4 -44.4% 51 58 7 13.7% 87 90 3 3.4%"
+    },
+    {
+      "meta": {
+        "file": "JCF-Murder-Stats.pdf",
+        "source_name": "division_crime_stats",
+        "pipeline": "baseline",
+        "page": 1
+      },
+      "text": "St. Mary 23 14 -9 -39.1% 13 9 -4 -30.8% 10 6 17 17 0 0.0% 20 18 -2 -10.0% 26 47 21 80.8% 99 105 6 6.1%\nPortland 9 5 -4 -44.4% 7 3 -4 -57.1% 4 2 11 19 8 72.7% 9 5 -4 -44.4% 51 58 7 13.7% 87 90 3 3.4%\nSt. Elizabeth 13 28 15 115.4% 14 15 1 7.1% 10 8 24 14 -10 -41.7% 24 16 -8 -33.3% 95 73 -22 -23.2% 170 146 -24 -14.1%\nManchester 30 28 -2 -6.7% 22 28 6 27.3% 11 12 20 11 -9 -45.0% 23 18 -5 -21.7% 108 41 -67 -62.0% 203 126 -77 -37.9%\nClarendon 34 29 -5 -14.7% 33 27 -6 -18.2% 17 17 14 17 3 21.4% 49 33 -16 -32.7% 94 64 -30 -31.9% 224 170 -54 -24.1%\nKingston\nCentral 16 8 -8 -50.0% 11 14 3 27.3% 14 13 7 1 -6 -85.7% 55 42 -13 -23.6% 17 13 -4 -23.5% 106 78 -28 -26.4%\nKingston\nEastern 19 24 5 26.3% 34 21 -13 -38.2% 24 15 13 12 -1 -7.7% 21 19 -2 -9.5% 28 25 -3 -10.7% 115 101 -14 -12.2%\nKingston\nWestern 30 20 -10 -33.3% 29 37 8 27.6% 22 24 8 14 6 75.0% 5 9 4 80.0% 6 9 3 50.0% 78 89 11 14.1%\nSt. Andrew"
+    },
+    {
+      "meta": {
+        "file": "JCF-Murder-Counts.pdf",
+        "pipeline": "baseline",
+        "page": 4,
+        "source_name": "murder_counts"
+      },
+      "text": "Y E A R M U R D E R\n2015 1,209.00\n2016 1,355.00\n2017 1,647.00\n2018 1,291.00\n2019 1,340.00\n2020 1,334.00\n2021 1,479.00\n2022 1,516.00\n2023 1,406.00\n2024 1,147.00\n2025 675.00\n11/9/26, 4:17 AM about:blank\nabout:blank 4/4"
+    },
+    {
+      "meta": {
+        "source_name": "traffic_fines",
+        "file": "JCF-Fines.pdf",
+        "pipeline": "baseline",
+        "page": 2
+      },
+      "text": "68 Failing to prominently display license or certified copy at driving school $10,000 0 N Regulation 188(2)\n69 Failing To Remain Stationery When Stopped By School Crossing Warden $12,000 6 N Section 81(3)(b)\n70 Failing To Stop Or Observe Provisions Of A Pedestrian Crossing $10,000 4 N Section 83(3)\n71 Failing to use emergency warning sign $5,000 0 N Regulation 262(6)\n72 Failing To Yield Right Of Way at Pedestrian Crossing $10,000 4 N Section 83(3) \n73 Failing to yield right of way to emergency vehicles $25,000 0 N Regulation 282(3)\n74 Fitting or using lamp fitted in contravention of the Regulations $10,000 0 N Regulation 85(9)\n75 Fraudulent Use Of Registration Plate or Decal $10,000 0 N Section 13(3)\n76 Leaving Motor Vehicle Unattended Without Stopping Engine $3,000 0 N Section 89(4)\n77 Leaving/Abandoning Motor Vehicle On Road Causing Obstruction $5,000 0 N Section 94(1)\n78 Licence Disc Not Affixed $5,000 0 N Section 13(5)\n79 More Person On Motor Cycle $5,000 3 N Section 67(2)"
+    },
+    {
+      "meta": {
+        "pipeline": "baseline",
+        "source_name": "murder_counts",
+        "file": "JCF-Murder-Counts.pdf",
+        "page": 2
+      },
+      "text": "Y E A R M U R D E R\n1979 351.00\n1980 889.00\n1981 490.00\n1982 405.00\n1983 424.00\n1984 484.00\n1985 434.00\n1986 449.00\n1987 442.00\n1988 414.00\n1989 439.00\n1990 542.00\n1991 561.00\n1992 629.00\n1993 654.00\n1994 690.00\n1995 780.00\n1996 925.00\n11/9/26, 4:17 AM about:blank\nabout:blank 2/4"
+    }
+  ],
+  "Q8_column_mapping::docling": [
+    {
+      "meta": {
+        "file": "JCF-Murder-Stats.pdf",
+        "source_name": "division_crime_stats",
+        "pipeline": "docling",
+        "page": 1
+      },
+      "text": "| - |\n -48. St. Ann, % = -22.1%. St. Mary, Murder 2025 = 23. St. Mary, Murder 2026 = 14. St. Mary, +/- = -9. St. Mary, % = -39.1% 13. St. Mary, Shooting 2025 = 9. St. Mary, Shooting 2026 = . St. Mary, +/- = -4. St. Mary, % = -30.8%. St. Mary, Persons injured 2025 = 20 10. St. Mary, Person Injured 2026 = 6. St. Mary, Rape 2025 = 17. St. Mary, Rape 2026 = 17. St. Mary, +/- = 0 0.0%. St. Mary, % = 20. St. Mary, Robbery 2025 Robbery 2026 = 18. St. Mary, +/- % = -2 -10.0% 26. St. Mary, Break- in 2025 Break- 2026 = 47. St. Mary,  = 21. St. Mary, In +/- = 80.8%. St. Mary, % = 99. St. Mary, Grand Total 2025 Grand Total"
+    },
+    {
+      "meta": {
+        "page": 1,
+        "file": "JCF-Murder-Stats.pdf",
+        "source_name": "division_crime_stats",
+        "pipeline": "docling"
+      },
+      "text": "| - |\n St. Elizabeth, Murder 2026 = 28. St. Elizabeth, +/- = 15. St. Elizabeth, % = 115.4% 14. St. Elizabeth, Shooting 2025 = . St. Elizabeth, Shooting 2026 = 15. St. Elizabeth, +/- = 1. St. Elizabeth, % = 7.1%. St. Elizabeth, Persons injured 2025 = 10. St. Elizabeth, Person Injured 2026 = 8. St. Elizabeth, Rape 2025 = 24. St. Elizabeth, Rape 2026 = 14. St. Elizabeth, +/- = -10 -41.7%. St. Elizabeth, % = 24. St. Elizabeth, Robbery 2025 Robbery 2026 = 16. St. Elizabeth, +/- % = -8 -33.3% 95. St. Elizabeth, Break- in 2025 Break- 2026 = 73. St. Elizabeth,  = -22. St. Elizabeth, In +/- = -23.2%. St. Elizabeth, % = 170. St. Elizabeth, Grand Total 2025 Grand Total 2026 = 146. St. Elizabeth, +/- = -24. St. Elizabeth, % ="
+    },
+    {
+      "meta": {
+        "file": "JCF-Murder-Stats.pdf",
+        "page": 1,
+        "pipeline": "docling",
+        "source_name": "division_crime_stats"
+      },
+      "text": "| - |\n Ann, Murder 2025 = 50. St. Ann, Murder 2026 = 33. St. Ann, +/- = -17. St. Ann, % = -34.0% 30. St. Ann, Shooting 2025 = 13. St. Ann, Shooting 2026 = . St. Ann, +/- = -17. St. Ann, % = -56.7%. St. Ann, Persons injured 2025 = 11. St. Ann, Person Injured 2026 = . St. Ann, Rape 2025 = 17. St. Ann, Rape 2026 = 15. St. Ann, +/- = -2. St. Ann, % = -11.8% 52. St. Ann, Robbery 2025 Robbery 2026 = 28. St. Ann, +/- % = 0.0% 24 -24 -46.2% 68. St. Ann, Break- in 2025 Break- 2026 = 80. St. Ann,  = 12. St. Ann, In +/- = 17.6% 217. St. Ann, % = 169. St. Ann, Grand Total 2025 Grand Total 2026 = . St. Ann, +/- ="
+    },
+    {
+      "meta": {
+        "pipeline": "docling",
+        "source_name": "division_crime_stats",
+        "page": 1,
+        "file": "JCF-Murder-Stats.pdf"
+      },
+      "text": "| - |\n Catherine South, +/- % = -16 -23.9% 57. St. Catherine South, Break- in 2025 Break- 2026 = 39. St. Catherine South,  = -18 -31.6%. St. Catherine South, In +/- = 257. St. Catherine South, % = . St. Catherine South, Grand Total 2025 Grand Total 2026 = 187. St. Catherine South, +/- = -70. St. Catherine South, % = -27.2%. St. Thomas, Murder 2025 = 16. St. Thomas, Murder 2026 = 9. St. Thomas, +/- = -7. St. Thomas, % = -43.8%. St. Thomas, Shooting 2025 = 14. St. Thomas, Shooting 2026 = 10. St. Thomas, +/- = -4. St. Thomas, % = -28.6%. St. Thomas, Persons injured 2025 = 7. St. Thomas, Person Injured 2026 = 4. St. Thomas, Rape 2025 = 19. St. Thomas, Rape 2026 = 12. St. Thomas, +/- = -7. St. Thomas, %"
+    },
+    {
+      "meta": {
+        "page": 1,
+        "pipeline": "docling",
+        "source_name": "division_crime_stats",
+        "file": "JCF-Murder-Stats.pdf"
+      },
+      "text": "| - |\n Murder 2026 = 54. St. James, +/- = 8. St. James, % = 17.4% 47. St. James, Shooting 2025 = . St. James, Shooting 2026 = 50. St. James, +/- = 3. St. James, % = 6.4%. St. James, Persons injured 2025 = 36. St. James, Person Injured 2026 = 35. St. James, Rape 2025 = 17. St. James, Rape 2026 = 19. St. James, +/- = 2. St. James, % = 11.8% 59. St. James, Robbery 2025 Robbery 2026 = 38. St. James, +/- % = -21 -35.6% 36. St. James, Break- in 2025 Break- 2026 = 62. St. James,  = 26. St. James, In +/- = 72.2% 205. St. James, % = 223. St. James, Grand Total 2025 Grand Total 2026 = . St. James, +/- = 18. St. James, % = 8.8%. Trelawny, Murder 2025 ="
+    }
+  ]
+}

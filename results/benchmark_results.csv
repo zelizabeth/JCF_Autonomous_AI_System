@@ -1,0 +1,17 @@
+query_id,pipeline,keyword_recall,missing_facts,first_hit_rank,latency_ms
+Q1_tabular_fines,baseline,1.0,,2.0,43.2
+Q1_tabular_fines,docling,1.0,,1.0,43.7
+Q2_divisional_stats,baseline,1.0,,1.0,11.4
+Q2_divisional_stats,docling,1.0,,1.0,15.7
+Q3_wanted_registry,baseline,1.0,,1.0,14.4
+Q3_wanted_registry,docling,1.0,,2.0,13.9
+Q4_historical_murders,baseline,0.0,"889.00; 1,674.00; 1,147.00",,12.5
+Q4_historical_murders,docling,0.67,"1,147.00",3.0,15.5
+Q5_multi_row_section,baseline,0.0,"40,000; 14",,11.5
+Q5_multi_row_section,docling,0.0,"40,000; 14",,14.7
+Q6_page_break_row,baseline,1.0,,1.0,14.6
+Q6_page_break_row,docling,1.0,,2.0,13.0
+Q7_ocr_only_fact,baseline,1.0,,1.0,10.9
+Q7_ocr_only_fact,docling,0.0,DARKNESS; Mountain View,,12.0
+Q8_column_mapping,baseline,1.0,,1.0,13.7
+Q8_column_mapping,docling,1.0,,1.0,14.1
