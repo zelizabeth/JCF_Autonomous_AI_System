@@ -230,7 +230,7 @@ def log_action(kind: str, payload: dict) -> str:
 
 
 @tool
-def issue_traffic_notice(section: str, offence_description: str, location: str,
+def issue_traffic_notice(section: str, offence_description: str, location: str = "Not specified",
     driver_name: str = "Unidentified driver") -> str:
     """
     HIGH-RISK: issue an OFFICIAL traffic violation notice. A human officer must approve it first.
@@ -239,7 +239,7 @@ def issue_traffic_notice(section: str, offence_description: str, location: str,
     Args:
         section: the legal section code,
         offence_description: the offence, worded as in the fine schedule.
-        location: where the offence happened.
+        location: where the offence happened if specified.
         driver_name: the driver's name, if known.
 
     Example:

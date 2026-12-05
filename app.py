@@ -2,7 +2,6 @@
 import streamlit as st
 import uuid
 import json
-import re
 
 from dotenv import load_dotenv
 from langchain_core.messages import HumanMessage, AIMessage, ToolMessage
@@ -168,6 +167,8 @@ with chat_col:
 
         if isinstance(message, HumanMessage):
             with st.chat_message("user"):
+                if "[REDACTED_" in str(message.content):
+                    st.badge("PII Redacted", color="orange")
                 st.markdown(str(message.content))
 
         elif isinstance(message, AIMessage):
@@ -180,7 +181,7 @@ with chat_col:
                     with st.expander("Agent Reasoning Steps"):
                         for tool in message.tool_calls:
 
-                            if tool["name"].startswith("ask_"):
+                            if tool["name"] in ("traffic_fine_specialist", "crime_statistics_analyst"):
                                 st.badge(
                                     "Subagent Delegation",
                                     color="blue"
@@ -332,8 +333,9 @@ with review_col:
     if not events:
         st.caption("No recorded events yet.")
 
-    for event in events[-10:]:
-        st.badge(event["kind"], color="blue")
+    colours = {"tool_error": "red", "delegation": "blue", "hitl": "orange"}
+    for event in [e for e in events if e["kind"] != "source"][-10:]:
+        st.badge(event["kind"], color=colours.get(event["kind"], "gray"))
         st.caption(
             f"{event['agent']}: {event['detail']}"
         )
@@ -346,12 +348,13 @@ with review_col:
 
     for message in messages:
         if isinstance(message, (AIMessage, ToolMessage)):
-            sources.update(
-                re.findall(
-                    r"\[Source: ([^\]]+)\]",
-                    str(message.content)
-                )
-            )
+            for line in str(message.content).split("\n"):
+                if line.startswith("[Source: "):
+                    sources.add(line[len("[Source: "):].rstrip("]"))
+
+    for event in events:
+        if event["kind"] == "source":
+            sources.add(event["detail"])
 
     if sources:
         for source in sorted(sources):

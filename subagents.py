@@ -69,6 +69,11 @@ def create_subagents(model):
             config={"configurable": {"thread_id": thread_id}}
         )
         messages = response["messages"]
+        for m in messages:
+            if m.type == "tool":
+                for line in str(m.content).split("\n"):
+                    if line.startswith("[Source: "):
+                        record("source", name, line[len("[Source: "):].rstrip("]"))
         record("delegation", name, f"{len(messages)} messages stayed inside {name}; only the final answer was returned") 
         return messages[-1].content
 
