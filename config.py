@@ -24,7 +24,6 @@ TOP_K = 5
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
 SUPERVISOR_MODEL = os.getenv("SUPERVISOR_MODEL", "groq:openai/gpt-oss-120b")
 SUBAGENT_MODEL = os.getenv("SUBAGENT_MODEL", "groq:openai/gpt-oss-20b")
-SUMMARY_MODEL = os.getenv("SUMMARY_MODEL", "groq:openai/gpt-oss-20b")
 
 SOURCE_NAMES = {
     "JCF-Fines.pdf": "traffic_fines",
