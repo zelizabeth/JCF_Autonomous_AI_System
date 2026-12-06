@@ -4,7 +4,4 @@ __pycache__/
 *.pyc
 chroma_db/
 data/docling_md/
-results/actions_log.jsonl
 .pytest_cache/
-docs/
-README.md

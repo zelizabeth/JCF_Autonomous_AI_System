@@ -58,10 +58,17 @@ I also backed up the conflicting uv.lock file.
 Git confirmed that the rebase and push were successful
 and that the working tree was clean.
 
-## Additional Team Entries
+## Entry 4 - Debugging app
 
-To be completed by Members A, B and C.
+**Member:** Danielle Simpson (Member B)
 
-## AI Influence on System Architecture
+**AI Tool:** Claude
 
-To be completed after system integration and testing.
+**Original Prompt:**
+this fails. why? "List all individuals currently listed as...."
+
+**AI Response Summary:**
+Claude provided some possible reasons for that test not passing in the app
+
+**Critical Judgement:**
+After Analysing the code based on the possible reasons for failure, the error was identified and fixed.
