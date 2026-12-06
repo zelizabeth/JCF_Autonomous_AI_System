@@ -1,4 +1,4 @@
-"""Read JCF PDFs with Docling and save searchable pieces."""
+"""Read JCF PDFs with the Docling Pipeline and save searchable pieces."""
 from docling.chunking import HybridChunker
 from docling.datamodel.base_models import InputFormat
 from docling.datamodel.pipeline_options import PdfPipelineOptions, TableFormerMode
@@ -39,7 +39,7 @@ def read_pdf(pdf_name, source_name):
     return chunks
 
 
-# Read all JCF PDFs.
+# convert all JCF PDFs.
 def read_pdfs():
     """Convert every configured JCF PDF."""
     all_chunks = []

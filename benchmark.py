@@ -15,7 +15,7 @@ WITH_LLM = "--with-llm" in sys.argv
 PIPELINES = ["baseline", "docling"]
 
 
-# List the test questions and their expected answers.
+# Test questions and their expected answers.
 def get_queries():
     """Return the benchmark questions and expected facts."""
     return [
@@ -77,9 +77,9 @@ def contains(text, fact):
     return norm(fact) in norm(text)
 
 
-# Prepare the tool that writes the answers.
+# Prepare the model that writes the answers.
 def get_llm():
-    """Prepare the tool that writes the answers. Example: answer from the found text only."""
+    """Prepare the model that writes the answers. Example: answer from the found text only."""
     return init_chat_model(SUBAGENT_MODEL, temperature=0)
 
 

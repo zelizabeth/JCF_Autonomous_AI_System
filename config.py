@@ -36,7 +36,7 @@ SOURCE_NAMES = {
 TRAFFIC_DEPT_EMAIL = os.getenv("TRAFFIC_DEPT_EMAIL", "traffic.department@jcf.example")
 
 
-#  Prepare the tool that turns text into numbers. 
+#  Prepare the text search model that turns text into numbers. 
 def get_embeddings():
     """Prepare the text search model."""
     return HuggingFaceEmbeddings(model_name=EMBEDDING_MODEL)
