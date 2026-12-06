@@ -1,4 +1,4 @@
-"""Read JCF PDFs and save their text for searching."""
+"""Read JCF PDFs with the Baseline pipeline and save their text for searching."""
 from io import BytesIO
 
 from langchain_chroma import Chroma
@@ -15,7 +15,7 @@ embeddings = get_embeddings()
 print("embedding dimensions:", len(embeddings.embed_query("hello world")))
 
 
-# Read one PDF and copy text found in its pages or pictures.
+# Read one PDF and copy text found in its pages or pictures/images.
 def read_pdf(pdf_name, source_name):
     """Read one PDF and copy text found in its pages or images."""
     loader = PdfReader(str(RAW_DIR / pdf_name))
